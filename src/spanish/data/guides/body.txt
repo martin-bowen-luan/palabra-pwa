@@ -1,0 +1,30 @@
+body-01|cuerpo|身体感受,运动休闲|Después de entrenar me duele todo el cuerpo.|训练完我浑身都疼。|说全身都疼时，todo 放在 el 前面，动词跟单数的 cuerpo 搭配用 duele。
+body-02|cabeza|讲述经历,看病|Me he dado un golpe en la cabeza.|我撞到头了。|说自己不小心撞了一下，常用 darse un golpe，再用 en 引出撞到的身体部位。
+body-03|cara|日常作息,家居生活|Me lavo la cara con agua fría.|我用冷水洗脸。|洗自己的脸时，me 已经说明给谁洗了，后面说 la cara 就够了。
+body-04|ojo|身体感受,看病|Me pica el ojo izquierdo.|我左眼发痒。|两只眼睛都痒时要说 me pican los ojos，别忘了把 pica 也变成复数形式 pican。
+body-05|nariz|看病,身体感受|No puedo respirar por la nariz.|我没法用鼻子呼吸。|这里的 por 表示气流经过的地方，用嘴呼吸也一样，说 respirar por la boca。
+body-06|boca|身体感受,看病|Tengo la boca seca.|我口干。|形容嘴里干用 la boca seca，想表达渴了要喝水则说 tengo sed。
+body-07|diente|看病,讲述经历|Se me ha roto un diente.|我的一颗牙断了。|diente 泛指牙齿，后面用来嚼东西的大牙通常叫 muela。
+body-08|oreja|描述人物,学校学习|Llevas un lápiz detrás de la oreja.|你耳朵后面夹着一支铅笔。|oreja 指看得见的外耳，说耳朵里面疼通常用 me duele el oído。
+body-09|pelo|描述人物,颜色外观|Ana lleva el pelo corto y rizado.|安娜留着一头短卷发。|描述发型用 llevar el pelo 加长短或样式，单独一根头发则说 un pelo。
+body-10|cuello|身体感受,看病|Me duele el cuello al girar la cabeza.|我一转头就脖子疼。|cuello 指脖子，咽东西时嗓子疼则说 me duele la garganta。
+body-11|brazo|看病,身体感受|No puedo levantar el brazo derecho.|我抬不起右胳膊。|说整条胳膊用 brazo，只说手腕到手肘这一段用 antebrazo。
+body-12|mano|礼貌请求,旅行住宿|¿Me echas una mano con la maleta?|能帮我搬一下行李箱吗？|口语里 echar una mano 就是搭把手，后面用 con 接需要帮忙的事。
+body-13|dedo|衣着用品,描述人物|¿En qué dedo llevas el anillo?|你把戒指戴在哪根手指上？|单说 dedo 一般指手指，要说脚趾可以在后面加上 del pie。
+body-14|pierna|身体感受,日常作息|Se me ha dormido una pierna.|我一条腿麻了。|西语借用“睡着”来形容腿麻，手麻也可以说 se me ha dormido la mano。
+body-15|pie|身体感受,看病|Me duele la planta del pie.|我脚底疼。|说脚底用 la planta del pie，脚背则有个专门的词 empeine。
+body-16|espalda|看病,身体感受|Me duele la parte baja de la espalda.|我后腰疼。|向医生描述后腰这一带的疼痛，也可以直接说 me duelen las lumbares。
+body-17|corazón|身体感受,情绪状态|Antes del examen me late el corazón muy deprisa.|考试前我的心跳得很快。|西语说心脏跳动有专门的动词 latir，别把心跳的“跳”直译成 saltar。
+body-18|salud|家人朋友,打招呼|¿Qué tal está tu padre de salud?|你爸爸身体怎么样？|有人问起家人的身体时，可以用 está bien de salud 报个平安。
+body-19|dolor|看病,身体感受|¿Desde cuándo tienes ese dolor?|你从什么时候开始疼的？|医生问疼得厉不厉害时，在 dolor 后加 leve 表示轻微，加 fuerte 表示剧烈。
+body-20|médico|看病,约见安排|Quería pedir cita con el médico.|我想预约看医生。|预约时用 con 指明约哪位医生，去看医生则说 ir al médico。
+body-21|medicina|看病,交流回应|¿Para qué sirve esta medicina?|这药是干什么用的？|medicina 既能指药，也能指医学，听到 estudia medicina 就知道说的是学医。
+body-22|enfermo|职场沟通,身体感受|Estoy enfermo y hoy no puedo ir a trabajar.|我病了，今天没法去上班。|要讲自己是哪天病倒的，可以把 estoy enfermo 换成 me puse enfermo，再加上日期。
+body-23|sano|日常作息,身体感受|¿Es sano cenar tan tarde?|这么晚吃晚饭健康吗？|想问某个习惯对身体好不好，可以在 es sano 后面直接接动词原形。
+body-24|hambre|身体感受,点餐|Tengo mucha hambre. ¿Pedimos algo?|我很饿，咱们点点吃的吧？|hambre 以重读的 a 音开头，所以说 el hambre，但它仍是阴性词，要配 mucha。
+body-25|sed|身体感受,点餐|Esta sopa me da sed.|我喝了这汤就口渴。|说自己渴用 tener sed，说某样东西让人觉得渴则用 dar sed。
+body-26|sueño|身体感受,日常作息|Me está entrando sueño.|我开始犯困了。|说困了用 tener sueño，讲昨晚做了个梦则说 anoche tuve un sueño。
+body-27|descanso|运动休闲,日期时间|¿Cuánto dura el descanso?|休息时间有多长？|在西班牙看足球赛时，解说员提到的 el descanso 通常就是中场休息。
+body-28|ejercicio|运动休闲,日常作息|Subir escaleras también cuenta como ejercicio.|爬楼梯也算锻炼。|hacer ejercicio 泛指锻炼，加上 un 就变成做一项具体的练习，比如做一道习题。
+body-29|caminar|运动休闲,约见安排|¿Te apetece salir a caminar?|想出去走走吗？|salir a caminar 侧重出门走走，如果有人问怎么去车站，步行可以直接答 a pie。
+body-30|correr|运动休闲,日常作息|He empezado a correr por las mañanas.|我开始晨跑了。|约人出门跑步时常用 salir a correr，记得在两个动词之间加上 a。

@@ -5,6 +5,7 @@ import { isDue, markFluent } from '../domain/reviewScheduler'
 import { reviewUrgency, scheduleEnglishReview } from '../domain/englishReview'
 import type { SpanishDailyRecord, SpanishOutcome } from './sessionTypes'
 import { toLocalDate } from '../domain/stats'
+import { matchesSpanishScope } from './guides'
 
 export const normalizeSpanish = (text: string) => text.normalize('NFC').trim().toLocaleLowerCase('es')
 export const eligibleSpanish = (word: VocabularyEntry) => word.language === 'es' && word.spanishData?.eligible === true && word.spanishData.cloze.reviewed
@@ -23,10 +24,16 @@ export function buildSpanishGroup(words: VocabularyEntry[], progress: Record<str
   const groupFamilies = new Set(review.map(word=>word.spanishData!.lemmaId))
   if (mode !== 'review') for (const word of eligible) {
     if (review.length+newWords.length >= capacity) break
-    if (newCategory && word.category !== newCategory) continue
+    if (!matchesSpanishScope(word, newCategory)) continue
     const family=word.spanishData!.lemmaId
     if (progress[word.id] || day.entries[word.id] || groupFamilies.has(family) || (familyCount.get(family)??0)>=5) continue
-    newWords.push(word)
+    const data = word.spanishData!
+    if (newCategory.includes('场景·') && data.sceneCloze?.reviewed) {
+      // Old grammar notes may refer to a specific noun or article in the original sentence.
+      // The scene's matching guide supplies its explanation after the answer.
+      const grammar = { ...data.grammar, noteZh: undefined }
+      newWords.push({ ...word, spanishData: { ...data, grammar, cloze: data.sceneCloze } })
+    } else newWords.push(word)
     groupFamilies.add(family)
   }
   return {all:[...review,...newWords],review,newWords}

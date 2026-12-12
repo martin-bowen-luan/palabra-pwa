@@ -1,0 +1,30 @@
+home-01|casa|家居生活,家人朋友|Te llamo cuando llegue a casa.|我到家就给你打电话。|“到家”用 llegar a casa，“在家”用 estar en casa，两处 casa 前通常都不加冠词。
+home-02|habitación|旅行住宿,礼貌请求|¿Les queda alguna habitación individual?|你们还有单人间吗？|订房时 habitación doble 指双人间，想要两张单人床可以补充 con dos camas。
+home-03|cocina|家居生活,位置方向|La cocina está al lado del salón.|厨房就在客厅旁边。|cocina 也能指一个地方的烹饪风格，比如 la cocina vasca 指巴斯克菜。
+home-04|baño|礼貌请求,家居生活|¿Puedo usar el baño?|我能用一下洗手间吗？|在别人家借用洗手间说 baño 就很自然，公共场所的洗手间指示牌上还常写 Aseos。
+home-05|puerta|家居生活,日常作息|¿Has cerrado la puerta con llave?|你锁门了吗？|cerrar la puerta 可能只是把门关上，加上 con llave 就明确表示锁了门。
+home-06|ventana|家居生活,礼貌请求|¿Te importa si cierro la ventana?|你介意我把窗户关上吗？|想让窗户留条缝，可以说 dejar la ventana entreabierta。
+home-07|mesa|家居生活,日常作息|Hoy me toca poner la mesa.|今天轮到我摆餐具了。|饭前摆好餐具叫 poner la mesa，饭后收拾餐桌则说 quitar la mesa。
+home-08|silla|礼貌请求,交流回应|Perdona, ¿está libre esta silla?|不好意思，这把椅子空着吗？|问椅子有没有人坐时，libre 表示空着，对方回答 sí 就是说可以坐。
+home-09|cama|日常作息,家居生活|Me voy a la cama, que es tarde.|不早了，我去睡了。|irse a la cama 是上床睡觉，早上起床后整理床铺则说 hacer la cama。
+home-10|sofá|家居生活,位置方向|El mando está entre los cojines del sofá.|遥控器在沙发的靠垫之间。|买沙发时用 plaza 数座位，比如 un sofá de dos plazas 就是一张双人沙发。
+home-11|lámpara|家居生活,购物付款|Busco una lámpara de pie para el salón.|我想给客厅买盏落地灯。|挑灯时看 de 后面的词，lámpara de pie 是落地灯，lámpara de mesa 是台灯。
+home-12|llave|家居生活,购物付款|Necesito una copia de esta llave.|我想照这把钥匙再配一把。|在西班牙找配钥匙的地方，可以留意写着 Copias de llaves 的招牌。
+home-13|libro|学校学习,位置方向|¿En qué página del libro está el mapa?|地图在书的第几页？|上课听到 Abrid el libro por la página diez，就是让大家把书翻到第十页。
+home-14|cuaderno|学校学习,购物付款|Necesito un cuaderno de cuadros.|我需要一本方格本。|去文具店买本子，方格本用 de cuadros，横线本用 de rayas。
+home-15|papel|职场沟通,学校学习|¿Queda papel en la impresora?|打印机里还有纸吗？|papel 泛指纸，想请人递一张纸，可以用 una hoja de papel 来说清数量。
+home-16|bolígrafo|学校学习,交流回应|Este bolígrafo ya no pinta.|这支圆珠笔写不出字了。|bolígrafo 在西班牙常简称为 boli，向同学借笔可以说 ¿Me dejas un boli?。
+home-17|teléfono|礼貌请求,交流回应|¿Me das tu número de teléfono?|能告诉我你的电话号码吗？|在西班牙，人们常把 teléfono móvil 简称为 móvil，座机则叫 fijo。
+home-18|ordenador|职场沟通,学校学习|Se me ha quedado colgado el ordenador.|我的电脑卡住了。|在西班牙，笔记本电脑叫 ordenador portátil，同事之间常直接说 el portátil。
+home-19|reloj|日期时间,日常作息|Mi reloj va diez minutos adelantado.|我的表快了十分钟。|对表时，想说手表慢了十分钟，把 adelantado 换成 atrasado 就行。
+home-20|foto|礼貌请求,旅行住宿|¿Nos haces una foto a los dos?|能给我们俩拍张合照吗？|foto 是 fotografía 的简称，所以尽管以 o 结尾，仍然说 una foto。
+home-21|ropa|家居生活,衣着用品|Voy a tender la ropa.|我去晾衣服。|ropa 统称衣物，很多衣服说 mucha ropa，单说一件衣服可以用 una prenda。
+home-22|camisa|衣着用品,购物付款|¿Tiene esta camisa en azul?|这款衬衫有蓝色的吗？|camisa 通常指有领有扣的衬衫，短袖 T 恤叫 camiseta de manga corta。
+home-23|pantalón|衣着用品,购物付款|¿Puedo probarme este pantalón?|我可以试试这条裤子吗？|在西班牙，一条裤子既可以说 un pantalón，也可以用复数 unos pantalones。
+home-24|zapato|衣着用品,身体感受|Me aprieta el zapato izquierdo.|左脚这只鞋有点挤。|un zapato 只是一只鞋，要说一双鞋可以用 un par de zapatos。
+home-25|bolsa|购物付款,衣着用品|No necesito bolsa, gracias.|我不用袋子，谢谢。|超市结账时说的购物袋叫 bolsa，平时随身带的手提包常叫 bolso。
+home-26|dinero|购物付款,日常作息|Voy a sacar dinero del cajero.|我要去自动取款机取钱。|dinero 泛指钱，结账时想说明用现金付款，常说 pagar en efectivo。
+home-27|cosa|交流回应,家人朋友|Te quería preguntar una cosa.|我想问你件事。|聊天时用 una cosa 引出想问的事，想再补充一件事可以直接说 otra cosa。
+home-28|regalo|购物付款,礼貌请求|¿Me lo envuelve para regalo?|能帮我把它包装成礼物吗？|店员常用 ¿Es para regalo? 询问是不是送人的，好决定要不要做礼品包装。
+home-29|juego|运动休闲,家人朋友|¿Echamos una partida a este juego?|咱们玩一局这个游戏吧？|juego 指游戏本身，partida 指从开始到结束的一局，玩一局常说 echar una partida。
+home-30|música|表达喜好,运动休闲|¿Qué música te apetece escuchar?|你想听什么音乐？|放点音乐常说 poner música，想放一首具体的歌则说 poner una canción。

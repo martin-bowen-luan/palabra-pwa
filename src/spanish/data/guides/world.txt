@@ -1,0 +1,30 @@
+world-01|sol|天气季节,运动休闲|¿Nos sentamos al sol?|咱们坐到有太阳的地方去吧？|挑座位时，al sol 指阳光能晒到的地方，想坐阴凉处就说 a la sombra。
+world-02|luna|自然景物,日期时间|¿Has visto la luna llena esta noche?|你今晚看到满月了吗？|西语用表示“满”的 llena 来形容月圆，换成 luna nueva 就是新月。
+world-03|cielo|天气季节,自然景物|Ya se está despejando el cielo.|天开始放晴了。|天气预报里的 cielo despejado 指晴空，cielo cubierto 表示阴天。
+world-04|estrella|自然景物,交流回应|¡Mira cómo brilla esa estrella!|快看，那颗星星多亮啊！|星星发光用 brillar，想说星星一闪一闪的，还可以用表示眨眼的 parpadear。
+world-05|mar|旅行住宿,自然景物|¿Tienen habitaciones con vistas al mar?|你们有海景房吗？|订房时，con vistas al mar 表示能看到海，junto al mar 只说明离海近。
+world-06|río|问路,自然景物|Sigue por la orilla del río hasta el puente.|沿着河岸一直走到桥边。|问路时听到 al otro lado del río，说明要找的地方在河对岸。
+world-07|montaña|表达喜好,旅行住宿|¿Prefieres playa o montaña?|你喜欢去海边还是去山里？|在西班牙聊度假去处时，常把 playa 和 montaña 放在一起问，两边都可以省去冠词。
+world-08|árbol|约见安排,位置方向|Te espero debajo de ese árbol.|我在那棵树下等你。|约见面地点时，debajo del árbol 指树下，junto al árbol 指树旁。
+world-09|flor|自然景物,表达喜好|Me encanta el olor de esta flor.|我特别喜欢这朵花的香味。|闻到一股花香但不知道是哪种花时，可以笼统地说 huele a flores。
+world-10|animal|自然景物,交流回应|¿Qué animal hace ese ruido?|这是什么动物发出的声音？|家养动物可以说 animal doméstico，特指家里养的宠物时更常用 mascota。
+world-11|perro|日常作息,家居生活|Voy a sacar al perro.|我去遛狗。|在西班牙，sacar al perro 就能表示遛狗，这里的 al 是 a 和 el 的合写。
+world-12|gato|家居生活,礼貌请求|¿Puedes darle de comer al gato?|你能喂一下猫吗？|请人照看猫时，喂食用 darle de comer，给它添水可以说 ponerle agua。
+world-13|pájaro|自然景物,日常作息|Cada mañana oigo cantar a un pájaro.|我每天早上都听见一只鸟在唱歌。|日常说小鸟常用 pájaro，泛指包括企鹅在内的各种鸟类时用 ave。
+world-14|tiempo|天气季节,约见安排|¿Qué tiempo va a hacer el domingo?|星期天天气会怎么样？|问天气时 tiempo 跟 hacer 搭配，问对方有没有空则用 tener tiempo。
+world-15|lluvia|天气季节,约见安排|Dan lluvia para mañana.|天气预报说明天有雨。|在西班牙，口头转述预报常用 dan 加天气名词，比如预报有雪就说 dan nieve。
+world-16|viento|天气季节,家居生活|Cierra la ventana, que hace mucho viento.|把窗户关上吧，风很大。|说风大常用 hace mucho viento，预报里听到 rachas de viento 指的是阵风。
+world-17|nube|自然景物,颜色外观|Esa nube parece un barco.|那朵云看起来像一艘船。|指一朵云用 una nube，想描述天上云很多则可以说 está nublado。
+world-18|rojo|购物付款,衣着用品|¿Me puedo probar el vestido rojo?|我可以试试那条红色连衣裙吗？|同样是指红的那件，前面说的是 vestido 就用 el rojo，说的是 camisa 就用 la roja。
+world-19|azul|颜色外观,表达喜好|Me gusta más la camisa azul.|我更喜欢那件蓝衬衫。|挑蓝衬衫时，想要浅蓝色可以说 azul claro，深蓝色说 azul oscuro。
+world-20|verde|买菜做饭,颜色外观|El plátano todavía está verde.|这根香蕉还青着，没熟。|说水果 está verde 往往指还没熟，想说这个品种本来就是绿色的可以用 es verde。
+world-21|amarillo|问路,颜色外观|Busca el cartel amarillo de la entrada.|找一找入口处那块黄色的牌子。|amarillo 配 cartel 时以 o 结尾，换成表示箭头的 flecha，词尾就变成 a。
+world-22|blanco|点餐,颜色外观|¿Me pone una copa de vino blanco?|能给我来一杯白葡萄酒吗？|在西班牙餐馆里，白葡萄酒叫 vino blanco，红葡萄酒习惯说 vino tinto。
+world-23|negro|衣着用品,职场沟通|Necesito un pantalón negro para el trabajo.|我上班需要一条黑裤子。|想说穿了一身黑可以用 ir de negro，这里的 de 后面直接跟颜色，不加冠词。
+world-24|gris|衣着用品,颜色外观|¿Cómo me queda este jersey gris?|这件灰毛衣我穿着好看吗？|gris 的复数要加 es，灰裤子说 pantalones grises，别漏掉中间的 e。
+world-25|marrón|颜色外观,旅行住宿|Mi maleta es marrón y lleva una cinta roja.|我的行李箱是棕色的，系着一条红带子。|说一双棕色的鞋用 zapatos marrones，变成复数后，原来 ó 上的重音符号就去掉了。
+world-26|color|购物付款,颜色外观|¿Lo tienen en otro color?|这款还有别的颜色吗？|挑颜色时，en 后可以直接接颜色名，想要蓝色那款就说 lo quiero en azul。
+world-27|primavera|天气季节,旅行住宿|Esta primavera voy a Sevilla.|今年春天我要去塞维利亚。|esta 已经指明是今年春天，前面别再加上 en primavera 里的 en。
+world-28|verano|约见安排,天气季节|¿Qué planes tienes para el verano?|你夏天有什么打算？|聊暑期安排时还会听到动词 veranear，比如 veranear en Cádiz 就是去加的斯度暑假。
+world-29|otoño|天气季节,表达喜好|En otoño me gusta salir a buscar setas.|秋天我喜欢出去找蘑菇。|说初秋可以用 a principios de otoño，把 principios 换成 finales 就是秋末。
+world-30|invierno|天气季节,家居生活|En invierno ponemos la calefacción por la noche.|冬天我们晚上会开暖气。|说整个冬天用 todo el invierno，强调每年冬天都如此则用 todos los inviernos。

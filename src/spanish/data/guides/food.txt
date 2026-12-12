@@ -1,0 +1,30 @@
+food-01|agua|点餐,礼貌请求|¿Nos trae agua sin gas, por favor?|请给我们来点不带气的水，好吗？|agua 开头的 a 重读，所以说 el agua，形容词仍用阴性，如 el agua fría。
+food-02|café|点餐,表达喜好|Para mí, un café con leche.|我要一杯牛奶咖啡。|如果只想在浓缩咖啡里加一点牛奶，在西班牙可以点 un cortado。
+food-03|té|点餐,表达喜好|¿Tienen té negro con limón?|你们有柠檬红茶吗？|点红茶要说 té negro，西班牙茶单上的 té rojo 通常指普洱茶。
+food-04|leche|买菜做饭,购物付款|¿Dónde está la leche sin lactosa?|无乳糖牛奶在哪儿？|牛奶包装上的 entera 是全脂，semidesnatada 是半脱脂，desnatada 是脱脂。
+food-05|pan|买菜做饭,礼貌请求|¿Me corta el pan en rebanadas?|能帮我把面包切成片吗？|一片面包叫 una rebanada de pan，买一整条长面包可以说 una barra de pan。
+food-06|arroz|买菜做饭,数量比较|¿Cuánto arroz pongo para dos?|两个人吃要放多少米？|生米和熟米饭都叫 arroz，要说一粒米可以用 un grano de arroz。
+food-07|carne|买菜做饭,数量比较|¿Me pone medio kilo de carne picada?|能给我来半公斤肉末吗？|carne picada 只说明是肉末，想买牛肉末可以在后面加 de ternera。
+food-08|pescado|点餐,表达喜好|Hoy me apetece pescado a la plancha.|今天我想吃铁板煎鱼。|水里游的鱼叫 pez，买来做菜或端上餐桌的鱼叫 pescado。
+food-09|pollo|点餐,购物付款|Medio pollo asado para llevar, por favor.|请给我半只烤鸡，打包带走。|单点鸡胸肉用 pechuga de pollo，想吃鸡腿就说 muslo de pollo。
+food-10|huevo|点餐,买菜做饭|¿La salsa lleva huevo?|这酱里有鸡蛋吗？|问一道菜用了什么食材常用 llevar，这里的 huevo 指原料，前面不用加 un。
+food-11|queso|买菜做饭,购物付款|¿Me da doscientos gramos de este queso?|能给我来两百克这种奶酪吗？|在奶酪柜台，queso fresco 指新鲜奶酪，queso curado 指熟成时间较长的奶酪。
+food-12|fruta|日常作息,数量比较|Intento comer más fruta.|我尽量多吃水果。|fruta 常用单数统称水果，要说吃了两个水果，可以用 dos piezas de fruta。
+food-13|manzana|表达喜好,买菜做饭|Me gusta la manzana con piel.|我喜欢连皮吃苹果。|说“给苹果削皮”只需用 pelar una manzana，动词 pelar 已经包含去皮的意思。
+food-14|naranja|点餐,日常作息|¿Me pone un zumo de naranja pequeño?|能给我来一小杯橙汁吗？|西班牙常把橙汁叫作 zumo de naranja，想强调刚榨好可以加 recién exprimido。
+food-15|plátano|买菜做饭,颜色外观|Este plátano todavía está verde.|这根香蕉还没熟。|挑香蕉时，verde 可以指还没熟，熟得正好可以说 está en su punto。
+food-16|verdura|日常作息,买菜做饭|En casa comemos mucha verdura.|我们家蔬菜吃得多。|verdura 常用单数统称蔬菜，菜名里也常见复数，如 arroz con verduras 是蔬菜饭。
+food-17|tomate|点餐,日常作息|Para desayunar, una tostada con tomate.|早餐我要一片配番茄的烤面包。|在西班牙点 tostada con tomate，配的常是擦成泥的生番茄，还可以淋点橄榄油。
+food-18|patata|点餐,买菜做饭|¿La tortilla de patata lleva cebolla?|这个土豆蛋饼里有洋葱吗？|在西班牙，土豆常叫 patata，菜单上的 patatas bravas 是配辣酱的炸土豆块。
+food-19|sopa|点餐,日常作息|De primero, voy a tomar sopa.|第一道菜我要汤。|喝汤常说 tomar sopa，想再来一份汤可以说 otro plato de sopa。
+food-20|ensalada|点餐,礼貌请求|¿Me trae la ensalada sin aliñar?|我的沙拉可以不加调料吗？|aliñar la ensalada 指给沙拉调味，比如加橄榄油、醋和盐。
+food-21|desayuno|旅行住宿,日期时间|¿A qué hora sirven el desayuno?|几点供应早餐？|订房时看到 alojamiento y desayuno，说明房价里包含住宿和早餐。
+food-22|almuerzo|约见安排,职场沟通|¿A qué hora es el almuerzo de trabajo?|工作午餐是几点？|在西班牙部分地区，almuerzo 也指上午的加餐，约人吃午饭时最好说清时间。
+food-23|cena|家人朋友,约见安排|El viernes tenemos una cena de familia.|我们周五晚上有家庭聚餐。|有晚餐安排可以说 tener una cena，自己下厨做晚饭则说 hacer la cena。
+food-24|comida|点餐,日常作息|¿Pedimos comida a domicilio?|咱们叫外卖吧？|comida 可以泛指食物，在西班牙说 la hora de la comida 通常指午饭时间。
+food-25|azúcar|点餐,表达喜好|El café lo tomo sin azúcar.|我喝咖啡不加糖。|点咖啡时想另要一小包糖，可以说 un sobre de azúcar。
+food-26|sal|买菜做饭,数量比较|Échale una pizca de sal.|往里面加一小撮盐。|尝菜时说 está bien de sal，意思是这道菜咸淡正好。
+food-27|botella|点餐,数量比较|Una botella de agua para los tres, por favor.|请来一瓶水，我们三个人喝。|botella de agua 说的是瓶里装什么，botella de vidrio 说的是瓶子用什么做的。
+food-28|vaso|家居生活,礼貌请求|¿Me pasas un vaso limpio?|能递给我一个干净的玻璃杯吗？|vaso 通常指没有把手的杯子，喝葡萄酒用的高脚杯叫 copa。
+food-29|taza|日常作息,家居生活|Siempre uso la misma taza para el café.|我喝咖啡总用同一个杯子。|una taza de café 指一杯咖啡，una taza para café 说的是用来喝咖啡的杯子。
+food-30|plato|点餐,家居生活|¿Podemos compartir este plato?|我们可以分着吃这道菜吗？|点菜时 plato 指一道菜，饭后说 fregar los platos 就是洗盘子。

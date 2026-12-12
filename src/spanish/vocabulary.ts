@@ -7,6 +7,8 @@ import verbsText from './data/verb-sentences.txt?raw'
 import agreementText from './data/agreement-sentences.txt?raw'
 import { assertUniqueSentences, nounGender, parseSentence } from './data/validate'
 import { contextMeanings, contextualParts, finiteMeanings, lexicalDiscriminators } from './data/context'
+import { readGuides } from './data/readGuides'
+import { sceneCloze } from './data/sceneCloze'
 
 interface SourceRecord {
   word: string
@@ -52,6 +54,7 @@ function sentences(text: string) {
   return result
 }
 const bases = sentences(basesText), verbs = sentences(verbsText), agreement = sentences(agreementText)
+const guides = readGuides(legacy, import.meta.glob<string>('./data/guides/*.txt', { eager: true, query: '?raw', import: 'default' }))
 function recordFor(base: VocabularyEntry): SourceRecord {
   const candidates = sourceRecords.filter(r => r.word === base.term)
   const record = candidates.find(r => r.pos === pos[base.partOfSpeech] && (r.pos !== 'verb' || r.verbs.length))
@@ -81,6 +84,7 @@ function unit(base: VocabularyEntry, id: string, term: string, grammar: SpanishG
   const parsed = parseSentence(sentence, term)
   const text = parsed.before + parsed.answer + parsed.after
   const grammarLabel = label(grammar, contextualParts[base.id] ?? base.partOfSpeech)
+  const guide = guides.get(base.id)!
   const lemma = families[base.term] ?? base.term
   const contextualMeaning = contextMeanings[sentenceKey] ?? (grammar.tense && finiteMeanings[base.term]) ?? base.meaningZh
   const meaningZh = id === base.id ? base.meaningZh : contextualMeaning
@@ -95,6 +99,7 @@ function unit(base: VocabularyEntry, id: string, term: string, grammar: SpanishG
     ...base, id, term, meaningZh, chinese: meaningZh, spanish: term, example: text, exampleZh: parsed.translationZh,
     examples: [{ text, translationZh: parsed.translationZh, author: 'Original course sentence; model self-reviewed', license: 'CC-BY-SA-4.0' }],
     spanishData: {
+      guide, sceneCloze: id === base.id ? sceneCloze(base, guide, grammarLabel) : undefined,
       lemmaId: legacy.find(word => word.term === lemma)!.id, lemma, kind: id === base.id ? 'lemma' : 'form', grammar, grammarLabel, eligible: true,
       cloze: { id: `es:cloze:v1:${id}`, ...parsed, cueZh, reviewed: true, provenance: 'original', reviewVersion: 1 },
       source: { ...source.source, revision: revisions[base.term] },
@@ -135,7 +140,7 @@ const formUnits = legacy.flatMap(base => {
 })
 if (bases.size !== legacy.length || [...verbs.keys(), ...agreement.keys()].some(key => !consumed.has(key))) throw new Error('Orphan Spanish sentence')
 const units = [...baseUnits, ...formUnits]
-assertUniqueSentences(units.map(word => word.spanishData!.cloze))
+assertUniqueSentences([...units.map(word => word.spanishData!.cloze), ...baseUnits.map(word => word.spanishData!.sceneCloze!)])
 
 /** Offline corpus: only compact grammatical facts and authored sentences enter the bundle. */
 export const spanishVocabulary: VocabularyEntry[] = units

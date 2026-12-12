@@ -205,8 +205,14 @@
 .categoryRail button { min-height: 44px; flex: 0 0 auto; padding: 0 13px; border: 1px solid var(--line); border-radius: 7px; color: var(--muted); background: transparent; font-size: 13px; }
 .categoryRail .categoryActive { color: var(--paper); border-color: var(--ink); background: var(--ink); }
 .dictionaryList { border-top: 1px solid var(--line); }
+.tagFilter { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 12px; color: var(--muted); font-size: 13px; }
+.tagFilter select { min-height: 44px; font: inherit; font-size: 15px; color: var(--blue); background: var(--paper); border: 0; }
+.englishGuide { margin-top: 20px; font-size: 14px; line-height: 1.75; }
+.englishGuide span { color: var(--blue); }
+.englishGuide p { margin: 6px 0; overflow-wrap: anywhere; }
 .dictionaryRow { width: 100%; min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 12px 0; border: 0; border-bottom: 1px solid var(--line); background: transparent; text-align: left; cursor: pointer; }
-.dictionaryRow > span:first-child { display: flex; align-items: baseline; gap: 9px; }
+.dictionaryRow > span:first-child { display: flex; align-items: baseline; flex-wrap: wrap; gap: 3px 9px; min-width: 0; overflow-wrap: anywhere; }
+.dictionaryRow > span:last-child { flex: 0 0 39%; overflow-wrap: anywhere; }
 .dictionaryRow strong { font: 540 23px/1.2 'Source Serif 4 Variable', serif; }
 .dictionaryRow small, .dictionaryRow > span:last-child { color: var(--muted); font-size: 12px; }
 .dictionaryRow > span:last-child { text-align: right; font-size: 14px; }

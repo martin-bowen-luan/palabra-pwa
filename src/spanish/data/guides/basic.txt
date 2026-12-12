@@ -1,0 +1,30 @@
+basic-01|hola|打招呼,介绍自己|¡Hola! Soy Inés, la nueva vecina.|你好！我是新搬来的邻居伊内斯。|hola 开头的 h 不发音，整个词和表示“海浪”的 ola 读音相同。
+basic-02|adiós|打招呼,家人朋友|¡Adiós, papá! Te llamo al llegar.|爸爸，再见！我到了就给你打电话。|adiós 也能用于短暂分别，在西班牙和熟人道别还常说 hasta luego。
+basic-03|gracias|交流回应,家人朋友|Gracias por avisarme.|谢谢你提醒我。|想说清楚感谢对方做了什么，可以在 gracias por 后接动词原形。
+basic-04|por favor|礼貌请求,点餐|¿Me traes la carta, por favor?|麻烦给我拿份菜单，好吗？|por favor 分开写成两个词，点餐时只说菜名再加上这两个词也很自然。
+basic-05|sí|交流回应,交通出行|Sí, ese es mi asiento.|对，那是我的座位。|肯定回答里的 sí 要在 í 上写重音符号，表示“如果”的 si 则不用。
+basic-06|no|购物付款,交流回应|No, gracias. Ya tengo bolsa.|不用了，谢谢。我有袋子了。|婉拒店员的好意时，在 no 后稍停一下再说 gracias，听起来更客气。
+basic-07|perdón|问路,礼貌请求|Perdón, ¿por dónde se va al metro?|打扰一下，去地铁站怎么走？|向陌生人问路时可以用 perdón 引起对方注意，即使没做错事也能用。
+basic-08|bien|约见安排,交流回应|¿Te viene bien a las seis?|六点你方便吗？|商量时间时用 venir bien 问对方是否方便，回答时把 te 换成 me 即可。
+basic-09|mal|身体感受,看病|Me sienta mal la leche.|我喝了牛奶会不舒服。|说牛奶喝了不舒服用 me sienta mal，说牛奶变质了用 está mala。
+basic-10|mucho|表达喜好,衣着用品|Me gustan mucho estas botas.|我很喜欢这双靴子。|这里的 mucho 修饰 gustan，不用跟着复数名词 botas 变成 muchas。
+basic-11|poco|日常作息,学校学习|Leo poco en casa.|我在家很少看书。|leo poco 强调读得少，换成 leo un poco 就是说自己会读一点。
+basic-12|más|点餐,礼貌请求|¿Me traes una servilleta más?|能再给我拿一张餐巾纸吗？|想再要两张就说 dos servilletas más，把 más 放在名词后面。
+basic-13|menos|数量比较,交通出行|En bici tardo menos que en autobús.|我骑车比坐公交车用的时间少。|tardar menos 指用时更短，要说花的钱更少可以用 gastar menos。
+basic-14|también|交流回应,表达喜好|A mí también me gusta bailar.|我也喜欢跳舞。|想说“我也喜欢”可以简短地答 A mí también，“我也不喜欢”则用 A mí tampoco。
+basic-15|aquí|点餐,位置方向|¿Para tomar aquí o para llevar?|在这儿吃还是带走？|在西班牙的咖啡店里，选堂食时直接回答 Para tomar aquí 就行。
+basic-16|allí|位置方向,问路|¿Ves aquel quiosco de allí?|你看见那边那个报刊亭了吗？|指较远的地方常用 allí，指听话人身边的地方一般用 ahí。
+basic-17|ahora|职场沟通,交流回应|Ahora mismo te lo mando.|我现在就发给你。|在 ahora 后加上 mismo 能突出“马上就办”的意思，语气更干脆。
+basic-18|hoy|日期时间,购物付款|¿Hasta qué hora abrís hoy?|你们今天营业到几点？|hoy 可以直接放在句首或句末，商店招牌上的 solo hoy 表示“仅限今天”。
+basic-19|mañana|日期时间,学校学习|Mañana por la mañana tengo clase.|我明天上午有课。|第一个 mañana 单独用表示明天，后面的 por la mañana 指上午这个时段。
+basic-20|ayer|讲述经历,交通出行|Ayer perdí el tren.|我昨天没赶上火车。|ayer 指已经过去的一天，讲昨天发生的单次事件时常用 perdí 这样的简单过去时。
+basic-21|siempre|日常作息,买菜做饭|Siempre cocino con aceite de oliva.|我做饭总用橄榄油。|如果偶尔也有例外，可以在 siempre 前加 casi，表示“几乎总是”。
+basic-22|nunca|日常作息,点餐|Nunca pido postre.|我从来不点甜点。|nunca 放在动词前就不用加 no，放在动词后则要说 No pido nunca postre。
+basic-23|algo|约见安排,家人朋友|¿Tomamos algo después de clase?|下课后一起去喝点东西吗？|在西班牙，朋友约你 tomar algo 通常是邀你一起坐坐，喝什么可以见面再决定。
+basic-24|nada|购物付款,讲述经历|No he comprado nada.|我什么都没买。|回答“买了什么”时可以只说 Nada，答完整句时要在 he comprado 前加 no。
+basic-25|todo|学校学习,交流回应|¿Lo has entendido todo?|你全听懂了吗？|回答“我全懂了”时常把 lo 和 todo 搭配起来，说 Lo he entendido todo。
+basic-26|otro|购物付款,颜色外观|¿Lo tienes en otro color?|这款有别的颜色吗？|说“另一种颜色”直接用 otro color，别在 otro 前面多加一个 un。
+basic-27|mismo|运动休闲,家人朋友|Vamos al mismo gimnasio.|我们去的是同一家健身房。|说“同一家游泳馆”要用 la misma piscina，mismo 的词尾要跟着名词变。
+basic-28|muy|点餐,买菜做饭|La sopa está muy salada.|这汤很咸。|muy salada 只说明咸的程度，觉得咸过头了可以说 demasiado salada。
+basic-29|ya|约见安排,交流回应|Ya he llegado al portal.|我已经到楼门口了。|Ya he llegado 是已经到了，加个 casi 说 Ya casi he llegado 就是快到了。
+basic-30|todavía|购物付款,运动休闲|¿Todavía quedan entradas?|还有票吗？|问还有没有余票时，todavía 可以换成同样表示“还”的 aún，注意 ú 上的重音符号。

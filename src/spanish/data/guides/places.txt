@@ -1,0 +1,30 @@
+places-01|ciudad|问路,位置方向|¿Cómo llego al centro de la ciudad?|去市中心怎么走？|在当地问路时，省去 de la ciudad 只说 el centro，对方通常就知道你指的是市中心。
+places-02|pueblo|家人朋友,旅行住宿|En agosto vuelvo a mi pueblo.|我八月份回老家。|在西班牙说 mi pueblo，常指自己或家人来自的村镇，即使现在住在城里也能这么说。
+places-03|calle|位置方向,交流回应|¿En qué calle vives?|你住在哪条街上？|西班牙的地址里常把 calle 缩写成 C/，后面接街名和门牌号。
+places-04|plaza|约见安排,位置方向|¿Quedamos en la plaza a las seis?|我们六点在广场见好吗？|西班牙许多城镇的主广场叫 Plaza Mayor，约在那里见面可以说 en la Plaza Mayor。
+places-05|parque|运动休闲,日常作息|Suelo correr por el parque.|我常在公园里跑步。|去公园用 ir al parque，在公园里四处走走用 pasear por el parque。
+places-06|tienda|购物付款,日期时间|¿A qué hora cierra la tienda?|商店几点关门？|想说明商店卖什么，可以在 tienda de 后接商品名，比如 tienda de ropa 指服装店。
+places-07|mercado|买菜做饭,购物付款|Compro el pescado en el mercado.|我在市场买鱼。|mercado 指整个市场，里面卖鱼的摊位叫 puesto de pescado。
+places-08|restaurante|点餐,问路|¿Me recomiendas algún restaurante por aquí?|这附近有什么餐馆推荐吗？|想请人推荐一家餐馆时，用 algún restaurante 表示还没选定具体哪一家。
+places-09|hotel|旅行住宿,交通出行|¿El hotel tiene aparcamiento?|酒店有停车场吗？|hotel 开头的 h 不发音，连读 el hotel 时，el 里的 l 会和后面的 o 连起来。
+places-10|escuela|学校学习,介绍自己|Voy a una escuela de idiomas.|我在一所语言学校上课。|escuela de 后面可以接学习内容，比如 escuela de baile 就是舞蹈学校。
+places-11|universidad|学校学习,交通出行|¿Vas a la universidad en metro?|你坐地铁去大学吗？|在西班牙，同学聊天时常把 la universidad 简称为 la uni，冠词照样用 la。
+places-12|oficina|职场沟通,日期时间|Hoy salgo de la oficina a las seis.|我今天六点离开办公室。|说离开办公室用 salir de la oficina，说回办公室则用 volver a la oficina。
+places-13|hospital|看病,问路|¿Dónde está la entrada del hospital?|医院入口在哪儿？|hospital 前用 el，所以说医院的入口时，de 和 el 要合成 del。
+places-14|farmacia|看病,问路|¿Hay alguna farmacia de guardia cerca?|这附近有值班药房吗？|在西班牙，夜里或节假日需要买药时，可以找标着 farmacia de guardia 的药房。
+places-15|banco|购物付款,日常作息|Tengo que ir al banco a sacar dinero.|我得去银行取钱。|banco 也可以指长椅，听到 sacar dinero 这个取钱的说法就知道是指银行。
+places-16|estación|交通出行,问路|¿Es esta la estación de tren?|这里是火车站吗？|火车站常说 estación de tren，街边的公交站一般叫 parada de autobús。
+places-17|aeropuerto|交通出行,日期时间|¿Cuánto se tarda en llegar al aeropuerto?|到机场要多久？|问到机场要多久用 cuánto se tarda，想问到机场要多少钱则用 cuánto cuesta。
+places-18|playa|运动休闲,约见安排|¿Te apetece ir a la playa?|你想去海滩吗？|ir a la playa 可以只是去海边晒太阳或散步，想说下海游泳可以用 bañarse en el mar。
+places-19|país|介绍自己,交流回应|¿De qué país eres?|你来自哪个国家？|país 里的 í 带重音符号，a 和 í 要分成两个音节读，复数 países 也保留这个符号。
+places-20|mapa|问路,礼貌请求|¿Me lo señalas en el mapa?|能在地图上指给我看吗？|mapa 虽然以 a 结尾，前面却用 el，想要一张地图时说 un mapa。
+places-21|viaje|旅行住宿,交流回应|¡Buen viaje!|一路顺风！|送行时用 buen viaje 祝对方旅途顺利，回来后可以问 ¿Qué tal el viaje?
+places-22|coche|交通出行,家人朋友|¿Te llevo en coche?|我开车送你吧？|在西班牙说坐小汽车出行常用 en coche，单说这个短语听不出是谁开车。
+places-23|autobús|交通出行,问路|¿Qué autobús va al centro?|哪路公交车去市中心？|在西班牙，坐公交车常说 coger el autobús，这里的 coger 是搭乘的意思。
+places-24|tren|交通出行,讲述经历|He perdido el tren de las ocho.|我没赶上八点的火车。|在 tren 后用 de 接发车时间，比如 el tren de las ocho y media 指八点半的火车。
+places-25|avión|讲述经历,交通出行|Es la primera vez que viajo en avión.|这是我第一次坐飞机。|说乘飞机旅行用 viajar en avión，强调登上飞机这个动作时用 subir al avión。
+places-26|bicicleta|运动休闲,问路|¿Dónde puedo alquilar una bicicleta?|哪里可以租自行车？|bicicleta 常简称为 bici，看到 alquiler de bicis 就知道那里能租自行车。
+places-27|billete|交通出行,购物付款|Un billete de ida y vuelta a Toledo, por favor.|请给我一张去托莱多的往返票。|在西班牙买车票用 billete，只买单程就说 solo ida，买演出票则用 entrada。
+places-28|maleta|旅行住宿,交通出行|¿Tengo que facturar esta maleta?|这个行李箱需要托运吗？|在机场，托运箱子用 facturar una maleta，随身行李叫 equipaje de mano。
+places-29|camino|问路,位置方向|¿Voy por buen camino?|我走的方向对吗？|问路时用 por buen camino 确认路线，谈学习或工作时也能用它表示方向走对了。
+places-30|dirección|约见安排,位置方向|¿Me mandas la dirección por mensaje?|能发条消息把地址告诉我吗？|约见时问 la dirección 通常是要地址，坐车听到 en dirección a 加地名则表示开往某地。
