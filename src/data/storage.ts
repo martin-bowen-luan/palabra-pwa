@@ -16,7 +16,10 @@ import type { SpanishDailyRecord, SpanishDailyUpdate } from '../spanish/sessionT
 import { CHECKIN_STORES,GROUP_STORES,GroupLocal,putGroupCheckin,notifyGroups } from '../groups/local'
 import type { CheckinEvent,GroupBinding } from '../groups/types'
 
-const DB_VERSION = 8
+import { emptyCoach, type Coach } from '../lessons/coach'
+
+const DB_VERSION = 9
+const STORE_COACH = 'spanishCoach'
 const STORE_WORDBOOKS = 'wordbooks'
 const STORE_SPANISH_DAYS = 'spanishDays'
 const STORE_WORDLE = 'wordleGame'
@@ -249,6 +252,7 @@ export class PalabraStorage {
         let blocked = false
         request.onupgradeneeded = (event) => {
           const database = request.result
+          if (!database.objectStoreNames.contains(STORE_COACH)) database.createObjectStore(STORE_COACH)
           for(const name of GROUP_STORES)if(!database.objectStoreNames.contains(name))database.createObjectStore(name)
           if (!database.objectStoreNames.contains(STORE_WORDBOOKS)) database.createObjectStore(STORE_WORDBOOKS, { keyPath:'id' })
           if (!database.objectStoreNames.contains(STORE_SPANISH_DAYS)) database.createObjectStore(STORE_SPANISH_DAYS, { keyPath: 'id' })
@@ -534,10 +538,37 @@ export class PalabraStorage {
     await transactionDone(transaction)
   }
 
+  // A small, bounded snapshot keeps draft, feedback, spaced reviews and course progress atomic.
+  async getCoach(): Promise<Coach> {
+    const db = await this.open()
+    return await requestResult<Coach | undefined>(db.transaction(STORE_COACH).objectStore(STORE_COACH).get('es')) ?? emptyCoach()
+  }
+
+  async saveCoach(snapshot: Coach): Promise<Coach> {
+    const db = await this.open()
+    const tx = db.transaction(STORE_COACH, 'readwrite')
+    const store = tx.objectStore(STORE_COACH)
+    const current = store.get('es') as IDBRequest<Coach | undefined>
+    const saved = { ...snapshot, revision: snapshot.revision + 1 }
+    let stale = false
+    current.onsuccess = () => {
+      if ((current.result?.revision ?? 0) !== snapshot.revision) { stale = true; tx.abort(); return }
+      store.put(saved, 'es')
+    }
+    try { await transactionDone(tx) }
+    catch (error) { if (stale) throw new StaleStudySessionError(); throw error }
+    return saved
+  }
+
   async clearLearningData(language: LearningLanguage = 'es'): Promise<void> {
     const database = await this.open()
-    const transaction = database.transaction([STORE_PROGRESS, STORE_SESSIONS, STORE_ACTIVE, STORE_SPANISH_DAYS], 'readwrite')
-    if (language === 'es') transaction.objectStore(STORE_SPANISH_DAYS).clear()
+    const transaction = database.transaction([STORE_PROGRESS, STORE_SESSIONS, STORE_ACTIVE, STORE_SPANISH_DAYS, STORE_COACH], 'readwrite')
+    if (language === 'es') {
+      transaction.objectStore(STORE_SPANISH_DAYS).clear()
+      const store = transaction.objectStore(STORE_COACH)
+      const current = store.get('es') as IDBRequest<Coach | undefined>
+      current.onsuccess = () => store.put({ ...emptyCoach(), revision: (current.result?.revision ?? 0) + 1 }, 'es')
+    }
     const progressStore = transaction.objectStore(STORE_PROGRESS)
     const sessionsStore = transaction.objectStore(STORE_SESSIONS)
     const progressRequest = progressStore.getAll() as IDBRequest<WordProgress[]>
@@ -632,7 +663,8 @@ export class PalabraStorage {
     const settingsRequest = store.get('ai') as IDBRequest<AiSettings | undefined>
     let acquired = false
     settingsRequest.onsuccess = () => {
-      if (!settingsRequest.result?.enabled || settingsRequest.result.revision !== revision) return
+      const config = settingsRequest.result
+      if (!config || !(wordId === 'coach:es' ? config.coachEnabled : config.enabled) || config.revision !== revision) return
       const request = store.get('lease') as IDBRequest<AiLease | undefined>
       request.onsuccess = () => {
         if (request.result && request.result.expiresAt > now) return

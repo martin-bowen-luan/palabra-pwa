@@ -39,7 +39,7 @@ export function SettingsPage() {
       <a href="https://www.koolearn.com/dict/tag_2716_1.html" target="_blank" rel="noopener noreferrer">原始词表</a> · <a href="https://github.com/martin-bowen-luan/palabra-pwa/blob/main/docs/cfa-editorial-review.md" target="_blank" rel="noopener noreferrer">补充与校订说明</a>
     </section>}
     <GroupSettingsPanel />
-    {settings.learningLanguage === 'en' && <AiSettingsPanel />}
+    <AiSettingsPanel key={settings.learningLanguage} />
     {spanish.enabled && <section className={styles.settingsSection}><div className={styles.settingTitle}><h2>西语情境填词</h2></div><p className={styles.settingDescription}>在句子中练习词义、阴阳性和变位。每组最多 10 个，同一原词的新变化形式分散学习。</p><p className={styles.settingDescription}>复习间隔逐步延长：10 分钟、1 天、2 天、4 天、7 天、15 天、30 天。提示、答错或跳过后缩短间隔，跳过优先复习。</p></section>}
     {!spanish.enabled && <section className={styles.settingsSection}>
       {settings.learningLanguage === 'en' ? <><div className={styles.settingTitle}><h2>四关记忆</h2></div><p className={styles.settingDescription}>每组依次完成选择释义、例句回忆、无提示回忆和集中拼写。拼写可跳过，跳过词会优先复习。</p><p className={styles.settingDescription}>参考间隔：10 分钟、1 天、2 天、4 天、7 天、15 天、30 天。答错后缩短间隔，记住后逐渐延长。</p></> : <>
@@ -57,7 +57,7 @@ export function SettingsPage() {
     </section>
     <section className={styles.dangerSection}>
       <h2>学习数据</h2>
-      {!confirming ? <button onClick={() => setConfirming(true)}>{settings.learningLanguage==='en'?'清空全部英语学习记录':'清空学习记录'}</button> : <div className={styles.confirmClear}><p>{settings.learningLanguage==='en'?'全部英语词书（高考、小学、CFA）共用记忆，都会重置。西语、词典、设置、AI 与 Wordle 会保留。':'这会删除本机西语进度与每日记录，设置会保留。'}小组共享历史不会删除，仍按原期限保留。</p><button onClick={() => { void clearLearningData(); setConfirming(false) }}>确认清空</button><button onClick={() => setConfirming(false)}>取消</button></div>}
+      {!confirming ? <button onClick={() => setConfirming(true)}>{settings.learningLanguage==='en'?'清空全部英语学习记录':'清空学习记录'}</button> : <div className={styles.confirmClear}><p>{settings.learningLanguage==='en'?'全部英语词书（高考、小学、CFA）共用记忆，都会重置。西语、词典、设置、AI 与 Wordle 会保留。':'这会删除本机西语背词进度、每日记录、教练课程及草稿，设置会保留。'}小组共享历史不会删除，仍按原期限保留。</p><button onClick={() => { void clearLearningData(); setConfirming(false) }}>确认清空</button><button onClick={() => setConfirming(false)}>取消</button></div>}
     </section>
   </main>
 }

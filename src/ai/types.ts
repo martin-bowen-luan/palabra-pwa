@@ -1,6 +1,8 @@
 export interface AiSettings {
   id: 'ai'
   enabled: boolean
+  coachEnabled?: boolean
+  coachConsent?: boolean
   provider: 'deepseek' | 'qwen' | 'custom'
   baseUrl: string
   model: string

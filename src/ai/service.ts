@@ -2,7 +2,7 @@ import type { PalabraStorage } from '../data/storage'
 import type { VocabularyEntry } from '../types'
 import { DEFAULT_AI_SETTINGS, type AiSettings, type EncryptedCredential, type WordAiAnalysis } from './types'
 import { decryptCredential, encryptCredential } from './crypto'
-import { buildAnalysisIdentity, normalizeBaseUrl, requestAnalysis } from './protocol'
+import { buildAnalysisIdentity, normalizeBaseUrl, requestAnalysis, requestCoach, type CoachInput, type CoachAdvice } from './protocol'
 
 interface AiSnapshot {
   ready: boolean
@@ -35,6 +35,7 @@ export class AiService {
   private generation = 0
   private wordGenerations = new Map<string, number>()
   private task?: Task
+  private correction?: AbortController
   private channel?: BroadcastChannel
   constructor(private readonly storage: PalabraStorage, private readonly fetcher: typeof fetch = (...args) => fetch(...args)) {}
   getSnapshot = (): AiSnapshot => this.snapshot
@@ -45,7 +46,7 @@ export class AiService {
     if (wordId) this.emit({ wordCacheEpochs: { ...this.snapshot.wordCacheEpochs, [wordId]: (this.snapshot.wordCacheEpochs[wordId] ?? 0) + 1 } })
     else this.emit({ cacheEpoch: this.snapshot.cacheEpoch + 1, wordCacheEpochs: {} })
   }
-  private invalidate() { this.generation++; this.task?.controller.abort(); this.apiKey = undefined; this.emit({ unlocked: false }) }
+  private invalidate() { this.cancelRequests(); this.apiKey = undefined; this.emit({ unlocked: false }) }
 
   async load(): Promise<void> {
     if (!this.channel && typeof BroadcastChannel !== 'undefined') {
@@ -71,7 +72,10 @@ export class AiService {
   async configure(draft: AiSettings, apiKey: string, password: string): Promise<void> {
     const baseUrl = normalizeBaseUrl(draft.baseUrl)
     if (!draft.model.trim() || draft.model.length > 120) throw new Error('请填写有效的模型名。')
-    if (draft.consentVersion !== 1) throw new Error('请先阅读并同意数据与费用说明。')
+    const needsEnglishConsent = draft.enabled || !draft.coachEnabled
+    if ((needsEnglishConsent && draft.consentVersion !== 1) || (draft.coachEnabled && !draft.coachConsent)) {
+      throw new Error('请先阅读并同意数据与费用说明。')
+    }
     this.invalidate()
     const generation = this.generation
     const credential = await encryptCredential(apiKey.trim(), password, baseUrl)
@@ -79,7 +83,7 @@ export class AiService {
     const config = await this.storage.saveAiConfiguration({ ...draft, baseUrl, model: draft.model.trim(), revision: this.snapshot.settings.revision }, credential)
     if (generation !== this.generation) { await this.load(); throw aborted() }
     this.credential = credential
-    this.apiKey = config.settings.enabled ? apiKey.trim() : undefined
+    this.apiKey = config.settings.enabled || config.settings.coachEnabled ? apiKey.trim() : undefined
     this.emit({ settings: config.settings, hasCredential: true, unlocked: Boolean(this.apiKey), error: undefined })
     this.notify('configuration')
   }
@@ -92,8 +96,17 @@ export class AiService {
     this.emit({ settings: saved.settings }); this.notify('configuration')
   }
 
+  async setCoachEnabled(enabled: boolean, consent = false) {
+    const settings = this.snapshot.settings
+    if (enabled && !consent && !settings.coachConsent) throw new Error('请先阅读并同意数据与费用说明。')
+    this.invalidate()
+    const saved = await this.storage.saveAiConfiguration({ ...settings, coachEnabled:enabled, coachConsent:consent || settings.coachConsent }, this.credential)
+    this.emit({settings:saved.settings})
+    this.notify('configuration')
+  }
+
   async unlock(password: string): Promise<void> {
-    if (!this.snapshot.settings.enabled) throw new Error('请先启用 AI 模式。')
+    if (!this.snapshot.settings.enabled && !this.snapshot.settings.coachEnabled) throw new Error('请先启用 AI 模式。')
     if (!this.credential) throw new Error('请先配置 API 密钥。')
     const generation = this.generation
     const credential = this.credential
@@ -106,7 +119,7 @@ export class AiService {
     this.apiKey = key.trim(); this.emit({ unlocked: true })
   }
   lock(): void { this.invalidate() }
-  cancelRequests(): void { this.generation++; this.task?.controller.abort() }
+  cancelRequests(): void { this.generation++; this.task?.controller.abort(); this.correction?.abort() }
   private cancelAnalyses(wordId?: string): void {
     if (!wordId) { this.cancelRequests(); return }
     this.wordGenerations.set(wordId, (this.wordGenerations.get(wordId) ?? 0) + 1)
@@ -132,6 +145,40 @@ export class AiService {
     })
   }
 
+  async coach(input: CoachInput, signal: AbortSignal): Promise<CoachAdvice> {
+    const { settings }=this.snapshot
+    if (!settings.coachEnabled || !settings.coachConsent) throw new Error('请先在设置中开启西语批改。')
+    if (!this.apiKey || !this.credential) throw new Error('请先解锁密钥。')
+    if (!navigator.onLine) throw new Error('当前离线，可以先对照参考表达。')
+    if (this.task || this.correction) throw new Error('另一个请求正在处理，请稍后再试。')
+    if (!input.sentence.trim() || input.sentence.length>300) throw new Error('请填写 1 到 300 字的练笔。')
+    if (signal.aborted) throw aborted()
+    const controller = new AbortController()
+    this.correction = controller
+    const stop = () => controller.abort()
+    signal.addEventListener('abort',stop,{once:true})
+    this.emit({busy:true})
+    const owner=crypto.randomUUID()
+    let timedOut=false
+    const timer=setTimeout(()=>{timedOut=true;stop()},60000)
+    try {
+      if (!await this.storage.acquireAiLease(owner,settings.revision,Date.now(),'coach:es')) throw new Error('其他页面正在请求，或配置已更新。')
+      const current=await this.storage.getAiConfiguration()
+      if (controller.signal.aborted || !this.apiKey || current.settings.revision!==settings.revision ||
+          current.credential?.credentialId!==this.credential?.credentialId) throw aborted()
+      return await abortable(requestCoach(input,settings,this.apiKey,controller.signal,this.fetcher),controller.signal)
+    } catch(error) {
+      if(timedOut)throw new Error('批改超过 60 秒，请手动重试。')
+      throw error
+    } finally {
+      clearTimeout(timer)
+      signal.removeEventListener('abort',stop)
+      this.correction=undefined
+      this.emit({busy:false})
+      await this.storage.releaseAiLease(owner)
+    }
+  }
+
   async analyze(word: VocabularyEntry, options: { force?: boolean; signal?: AbortSignal } = {}): Promise<WordAiAnalysis> {
     const settings = this.snapshot.settings
     if (!settings.enabled || word.language !== 'en') throw new Error('AI 分析仅在英语 AI 模式下可用。')
@@ -149,6 +196,7 @@ export class AiService {
     }
     if (!navigator.onLine) throw new Error('当前离线，暂未缓存这个词的 AI 分析。')
     if (!this.apiKey || !this.credential) throw new Error('请在设置中解锁 API 密钥；已有分析仍可离线查看。')
+    if (this.correction) throw new Error('西语批改正在进行，请稍后再试。')
     if (this.task) {
       if (this.task.key === identity.key && !this.task.controller.signal.aborted) return this.join(this.task, options.signal)
       await abortable(this.task.promise.catch(() => undefined), options.signal)
