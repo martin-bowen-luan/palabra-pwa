@@ -154,3 +154,46 @@ describe('AI analysis lifecycle', () => {
     expect(fetcher).toHaveBeenCalledTimes(1)
   })
 })
+
+describe('Spanish sentence coaching',()=>{
+  const sample={sentence:'Ayer trabajo en casa.',goal:'讲一件已经完成的事'}
+  const suggestion={meaning:'clear',suggestion:'Ayer trabajé en casa.',explanationZh:'讲昨天已经做完的事，用 trabajé。'}
+  const reply=(body:unknown=suggestion,reason='stop')=>new Response(JSON.stringify({choices:[{finish_reason:reason,message:{content:JSON.stringify(body)}}]}))
+  it('sends a minimal approved input and no private learning context, requires a separate opt-in',async()=>{
+    const fetcher=vi.fn<typeof fetch>().mockImplementation(async()=>reply())
+    const {service,db}=await setup(fetcher)
+    const controller=new AbortController()
+    const input={...sample,private:'private-learning-records'}
+    await expect(service.coach(input,controller.signal)).rejects.toThrow(/开启/)
+    expect(fetcher).not.toHaveBeenCalled()
+    await service.setCoachEnabled(true,true)
+    await service.unlock('password123')
+    await expect(service.coach(input,controller.signal)).resolves.toEqual(suggestion)
+    const init=fetcher.mock.calls[0][1]!
+    const body=JSON.parse(String(init.body))
+    expect(JSON.parse(body.messages[1].content)).toEqual(sample)
+    expect(body.thinking).toEqual({type:'disabled'})
+    expect(body.response_format.type).toBe('json_object')
+    expect((await db.getAiConfiguration()).settings.enabled).toBe(true)
+    service.lock()
+    await expect(service.coach(sample,controller.signal)).rejects.toThrow(/解锁/)
+    expect(fetcher).toHaveBeenCalledTimes(1)
+  })
+  it('does not enable English AI, cancels, and rejects malformed or truncated suggestions with no retries',async()=>{
+    const fetcher=vi.fn<typeof fetch>().mockResolvedValueOnce(reply({},'length')).mockResolvedValueOnce(reply({...suggestion,meaning:'invalid'})).mockImplementation(()=>new Promise(()=>{}))
+    const {service}=await setup(fetcher)
+    await service.setCoachEnabled(true,true)
+    await service.setEnabled(false)
+    await service.unlock('password123')
+    expect(service.getSnapshot().settings.enabled).toBe(false)
+    const cancel=new AbortController()
+    await expect(service.coach(sample,cancel.signal)).rejects.toThrow(/截断/)
+    await expect(service.coach(sample,cancel.signal)).rejects.toThrow(/无效/)
+    const task=service.coach(sample,cancel.signal)
+    await vi.waitFor(()=>expect(fetcher).toHaveBeenCalledTimes(3))
+    service.lock()
+    await expect(task).rejects.toMatchObject({name:'AbortError'})
+    expect(fetcher.mock.calls[2][1]?.signal?.aborted).toBe(true)
+    expect(fetcher).toHaveBeenCalledTimes(3)
+  })
+})

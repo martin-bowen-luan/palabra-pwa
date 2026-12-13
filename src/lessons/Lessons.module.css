@@ -1,0 +1,480 @@
+.page,
+.practice,
+.writing,
+.summary,
+.head,
+.actions,
+.entry {
+  --serif: 'Source Serif 4 Variable', Georgia, serif;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.page a,
+.head a,
+.writing a,
+.entry {
+  color: var(--blue);
+  text-decoration: none;
+}
+.page a,
+.head a,
+.bottom button,
+.practice button,
+.correction button,
+.error button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--blue);
+  background: none;
+  border: 0;
+  cursor: pointer;
+  padding: 0;
+}
+.page button,
+.practice button,
+.actions button,
+.writing button {
+  cursor: pointer;
+}
+.entry {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 84px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  padding-block: 13px;
+  gap: 12px;
+  font-size: 15px;
+}
+.entry strong {
+  font-size: 18px;
+  font-weight: 610;
+  color: var(--ink);
+}
+.entry small {
+  display: block;
+  font-size: 14px;
+  color: var(--muted);
+}
+.entry b {
+  font: 26px/1 var(--serif);
+  vertical-align: -1px;
+  margin-left: 5px;
+}
+.page small,
+.head small,
+.summary small,
+.subtle,
+.writing small,
+.feedback small {
+  font-size: 14px;
+  color: var(--muted);
+  font-weight: 400;
+}
+.train {
+  aspect-ratio: 464/108;
+  width: 100%;
+  background: var(--blue);
+  mask: url('./train.svg') center / contain no-repeat;
+  margin: 6px 0 20px;
+}
+.hero {
+  padding: 22px 0 24px;
+  border-bottom: 1px solid var(--line);
+}
+.hero h2,
+.summary h1 {
+  font-size: 28px;
+  line-height: 1.3;
+  margin: 7px 0 10px;
+  letter-spacing: -0.03em;
+}
+.hero p {
+  margin: 4px 0 10px;
+}
+.hero small:first-of-type {
+  color: var(--blue);
+}
+.hero small:last-child {
+  font-size: 13px;
+  display: block;
+  text-align: center;
+  margin-top: 10px;
+}
+.main,
+.secondary {
+  width: 100%;
+  font-weight: 590;
+  padding: 9px;
+  min-height: 52px;
+  border-radius: 8px;
+  color: var(--paper);
+  background: var(--blue);
+  border: 0;
+}
+.main:disabled {
+  color: var(--muted);
+  background: var(--line);
+}
+.hero .main,
+.secondary {
+  margin-top: 12px;
+}
+.secondary {
+  color: var(--blue);
+  border: 1px solid var(--line);
+  background: transparent;
+}
+.sectionTitle,
+.summary h2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 19px;
+  margin: 24px 0 6px;
+}
+.row {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 0;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+.row b {
+  font: 520 28px/1 var(--serif);
+  color: var(--blue);
+}
+.row span {
+  font-weight: 560;
+}
+.row small {
+  display: block;
+  font-size: 13px;
+  margin-top: 3px;
+}
+.row em {
+  margin-left: auto;
+  font-size: 14px;
+  color: var(--blue);
+  font-style: normal;
+  flex-shrink: 0;
+}
+.schedule,
+.controls,
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+.schedule {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 15px;
+}
+.bottom {
+  flex-wrap: wrap;
+  border-top: 1px solid var(--line);
+  margin-top: 25px;
+  padding: 10px 0;
+  font-size: 14px;
+}
+.bottom button,
+.error {
+  color: var(--red);
+}
+.head > div:first-child {
+  min-height: 60px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+}
+.head small {
+  justify-self: end;
+}
+.head a {
+  width: max-content;
+  font-size: 15px;
+}
+.track {
+  display: flex;
+  gap: 4px;
+}
+.track i {
+  flex: 1;
+  height: 3px;
+  background: var(--line);
+}
+.track i[data-active='true'] {
+  background: var(--blue);
+}
+.saveState {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+  text-align: center;
+  margin: 5px 0 0;
+}
+.practice,
+.writing,
+.summary {
+  padding: clamp(20px, 6vh, 56px) 2px 24px;
+}
+.practice h1,
+.writing h1 {
+  margin: 0;
+  font-weight: 610;
+  font-size: clamp(21px, 5.6vw, 25px);
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+.reason {
+  font-size: 14px;
+  color: var(--blue);
+  margin: 0 0 12px;
+}
+.sentence {
+  font: 520 clamp(29px, 8.6vw, 38px) / 1.4 var(--serif);
+  letter-spacing: -0.022em;
+  margin: 12px 0 clamp(18px, 4vh, 38px);
+  text-wrap: pretty;
+}
+.sentence strong {
+  color: var(--blue);
+  font-weight: 580;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.14em;
+}
+.blank {
+  display: inline-block;
+  width: 2.1em;
+  border-bottom: 2px solid var(--blue);
+}
+.practice label {
+  color: var(--muted);
+  font-size: 15px;
+}
+.practice label b {
+  font: 590 22px/1.5 var(--serif);
+  color: var(--blue);
+}
+.practice input,
+.writing textarea,
+.correction input {
+  display: block;
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  padding: 8px 13px;
+  color: var(--ink);
+  background: var(--control);
+  margin: 6px 0;
+  caret-color: var(--blue);
+  font: 500 26px/1.42 var(--serif);
+}
+.practice input::placeholder,
+.writing textarea::placeholder {
+  color: var(--muted);
+  font-size: 17px;
+}
+.practice input:focus,
+.writing textarea:focus,
+.correction input:focus {
+  outline: 2px solid var(--blue);
+  outline-offset: 1px;
+}
+.accents {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 5px;
+  margin: 4px 0 12px;
+}
+.accents button {
+  font: 520 23px/1.3 var(--serif);
+  color: var(--ink);
+  justify-content: center;
+  border-bottom: 1px solid var(--line);
+}
+.controls button {
+  padding: 0 6px;
+  min-width: 44px;
+}
+.feedback p,
+.writing p {
+  margin: 5px 0 12px;
+}
+.correct {
+  color: var(--green);
+}
+.compare {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+  border-block: 1px solid var(--line);
+  padding: 13px 0;
+  margin: 18px 0 10px;
+}
+.compare b {
+  display: block;
+  font: 540 clamp(18px, 5vw, 25px) / 1.4 var(--serif);
+}
+.selected b,
+.selected small {
+  color: var(--blue);
+}
+.feedback summary,
+.writing summary {
+  min-height: 48px;
+  padding-block: 10px;
+  cursor: pointer;
+  color: var(--blue);
+}
+.writing h1 {
+  margin: 8px 0 18px;
+}
+.writing textarea {
+  font-size: 22px;
+  resize: vertical;
+}
+.writing details {
+  margin-top: 14px;
+  border-block: 1px solid var(--line);
+}
+.writing a {
+  text-decoration: underline;
+}
+.correction {
+  margin-top: 10px;
+}
+.correction input {
+  font: inherit;
+}
+.advice {
+  padding-left: 13px;
+  border-left: 2px solid var(--blue);
+  margin-top: 14px;
+}
+.example {
+  font: 490 22px/1.45 var(--serif);
+}
+.score {
+  font: 530 38px/1.35 var(--serif);
+  color: var(--blue);
+  margin: 16px 0;
+}
+.score small {
+  font-family: 'Noto Sans SC Variable', sans-serif;
+}
+:global([data-compact]) .practice,
+:global([data-compact]) .writing {
+  padding: 8px 2px;
+}
+:global([data-compact]) .head > div:first-child {
+  min-height: 44px;
+}
+:global([data-compact]) .sentence {
+  font-size: 25px;
+  margin: 4px 0 8px;
+}
+:global([data-compact]) .practice h1 {
+  font-size: 18px;
+}
+:global([data-compact]) .reason {
+  margin-bottom: 4px;
+  font-size: 13px;
+}
+:global([data-compact]) .practice input {
+  height: 44px;
+  margin: 1px 0;
+}
+:global([data-compact]) .saveState {
+  display: none;
+}
+:global([data-compact]) .accents {
+  margin: 0;
+}
+:global([data-compact]) .main {
+  min-height: 44px;
+}
+@media (max-width: 360px) {
+  .head small,
+  .compare small,
+  .entry small {
+    font-size: 12px;
+  }
+  .head strong {
+    font-size: 15px;
+  }
+  .row {
+    gap: 10px;
+  }
+}
+
+.transform {
+  color: var(--muted);
+  padding: 0 0 12px;
+  margin: 0 0 18px;
+  border-bottom: 1px solid var(--line);
+}
+.transform p {
+  margin: 4px 0 0;
+}
+.transform small,
+.blocks small {
+  font-size: 14px;
+  color: var(--muted);
+}
+.blocks > div {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.blocks > div button {
+  min-width: 44px;
+  margin-top: 5px;
+  padding: 4px 9px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: var(--ink);
+  font: 520 21px/1.4 var(--serif);
+  justify-content: center;
+}
+.blocks button:disabled {
+  color: var(--muted);
+  opacity: 0.58;
+}
+:global([data-compact]) .transform {
+  margin: 0 0 5px;
+  padding: 0 0 5px;
+}
+:global([data-compact]) .transform p {
+  font-size: 17px;
+}
+
+/* While the keyboard is open, retain the complete target sentence, its meaning and the verb.
+   The source sentence reappears as soon as the keyboard closes. */
+:global([data-compact]) .practice:focus-within > .transform,
+:global([data-compact]) .practice:focus-within > .reason {
+  display: none;
+}
+:global([data-compact]) .practice label {
+  font-size: 13px;
+}
+:global([data-compact]) .practice label b {
+  font-size: 18px;
+}
+:global([data-compact]) .practice .sentence {
+  line-height: 1.22;
+}
+:global([data-compact]) .practice h1 {
+  line-height: 1.36;
+}

@@ -82,7 +82,7 @@ describe('atomic group ledger',()=>{
     const old=await new Promise<IDBDatabase>((resolve,reject)=>{const r=indexedDB.open(name,7);r.onupgradeneeded=()=>{for(const [store,{keyPath,value}]of Object.entries(records))r.result.createObjectStore(store,{keyPath}).put(value)};r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)})
     old.close();const db=storage(name);expect(await db.getGroupBinding()).toBeUndefined();db.close()
     const upgraded=await new Promise<IDBDatabase>((resolve)=>{const r=indexedDB.open(name);r.onsuccess=()=>resolve(r.result)})
-    expect(upgraded.version).toBe(8)
+    expect(upgraded.version).toBe(9)
     for(const [store,{keyPath,value}]of Object.entries(records)){
       const actual=await new Promise(resolve=>{const r=upgraded.transaction(store).objectStore(store).get(value[keyPath] as string);r.onsuccess=()=>resolve(r.result)})
       expect(actual).toEqual(value)

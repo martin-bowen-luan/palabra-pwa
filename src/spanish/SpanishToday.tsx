@@ -1,3 +1,4 @@
+import { CoachEntry } from '../lessons/CoachEntry'
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useAppState } from '../app/AppState'
@@ -54,6 +55,7 @@ export function SpanishToday() {
       {activeSession?<button className={base.primaryButton} onClick={()=>navigate('/study')}>继续本组</button>:count<goal?<button disabled={busy||!available} className={base.primaryButton} onClick={()=>void begin('learn')}>开始今天的学习</button>:<><p className={styles.correct}>今日目标已达成</p><button disabled={busy||!available} className={base.primaryButton} onClick={()=>void begin('learn',true)}>自愿再练一组</button></>}
       {!available&&!activeSession&&<p className={styles.grammar}>{deferred?'当前范围暂无可安排的新词。可切换类别或恢复复习；同一原词的其他形式可能需留到后续日期。':newRemaining?'同一原词今天的新形式已安排完，其他形式会留到后续日期。':settings.spanishNewCategory?'此类别暂无新词，也没有到期复习。可切换类别或选择“全部”。':'暂时没有待学或到期词形，稍后再来复习。'}</p>}
     </section>
+    <CoachEntry />
     <section className={styles.paths} aria-label="学习与复习">
       <div><h2>学习</h2><p>{newRemaining} 个待学词形</p><small aria-live="polite">{deferred?'今天暂缓复习，明天自动恢复。':'到期复习优先，再加入新词。'}</small>
         <button type="button" className={base.textButton} aria-pressed={deferred} disabled={busy} onClick={()=>void toggleReview()}>{savingReview?'正在保存…':deferred?'恢复复习优先':'今天先学新词'}</button>

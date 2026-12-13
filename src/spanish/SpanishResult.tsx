@@ -1,3 +1,4 @@
+import { CoachEntry } from '../lessons/CoachEntry'
 import { useNavigate } from 'react-router-dom'
 import type { StudySession } from '../types'
 import { useAppState } from '../app/AppState'
@@ -18,6 +19,7 @@ export function SpanishResult({session}:{session:StudySession}) {
     {Boolean(session.skippedCount)&&<p className={base.inlineNotice}>跳过的词形已加入优先复习，约 10 分钟后再见。</p>}
     {course.error&&<p role="alert">{course.error}</p>}
     {more&&<button className={base.primaryButton} disabled={course.busy} onClick={()=>void course.start(mode).then(started=>{if(started)navigate('/study')})}>开始下一组</button>}
+    <CoachEntry />
     <button className={more?base.textButton:base.primaryButton} onClick={()=>navigate('/today')}>回到今日</button>
   </main>
 }
