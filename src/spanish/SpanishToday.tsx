@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 import { useAppState } from '../app/AppState'
 import { LanguageSwitch } from '../components/LanguageSwitch'
 import { isDue } from '../domain/reviewScheduler'
@@ -10,6 +10,8 @@ import base from '../styles/App.module.css'
 import styles from './Spanish.module.css'
 import { GroupEntry } from '../groups/GroupEntry'
 import { SpanishCategorySwitch } from './SpanishCategorySwitch'
+import { matchesSpanishScope } from './guides'
+import guideStyles from './Guide.module.css'
 
 export function SpanishToday() {
   const {activeSession,settings,vocabulary,progress,updateSettings}=useAppState(),course=useSpanish(),navigate=useNavigate()
@@ -23,7 +25,7 @@ export function SpanishToday() {
   const newCount=entries.filter(e=>e.kind==='new').length
   const eligible=vocabulary.filter(eligibleSpanish)
   const due=eligible.filter(w=>progress[w.id]&&isDue(progress[w.id])).length
-  const newRemaining=eligible.filter(w=>!progress[w.id]&&(!settings.spanishNewCategory||w.category===settings.spanishNewCategory)).length
+  const newRemaining=eligible.filter(w=>!progress[w.id]&&matchesSpanishScope(w,settings.spanishNewCategory)).length
   const available=buildSpanishGroup(vocabulary,progress,course.day,goal,new Date(),count>=goal,'learn',settings.spanishNewCategory,settings.spanishReviewDeferredOn).all.length>0
   const begin=async(mode:'learn'|'review',extra=false)=>{if(await course.start(mode,extra))navigate('/study')}
   const toggleReview=async()=>{
@@ -34,7 +36,11 @@ export function SpanishToday() {
     finally {setSavingReview(false)}
   }
   return <main className={base.page}>
-    <header className={base.brandHeader}><span className={base.brand}>palabra</span><span className={styles.grammar}>西语情境填词</span></header>
+    <header className={base.brandHeader}><span className={base.brand}>palabra</span>
+      {vocabulary.some(w => w.spanishData?.guide)
+        ? <Link to="/library?path=beginner" className={guideStyles.pathLink}>入门路线 <span aria-hidden="true">→</span></Link>
+        : <span className={styles.grammar}>西语情境填词</span>}
+    </header>
     <LanguageSwitch/>
     <SpanishCategorySwitch onSavingChange={setSavingCategory}/>
     <section className={base.todayHero}>

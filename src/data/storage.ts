@@ -21,8 +21,8 @@ const STORE_WORDBOOKS = 'wordbooks'
 const STORE_SPANISH_DAYS = 'spanishDays'
 const STORE_WORDLE = 'wordleGame'
 const STORE_WORDLE_DICTIONARY = 'wordleDictionary'
-// Revision 2 was used by local previews before the final sentence/cue audit.
-const DEFAULT_VOCABULARY_REVISIONS: Record<LearningLanguage, number> = { es: 3, en: 6 }
+// Spanish revision 4 adds usage guides while retaining every progress key.
+const DEFAULT_VOCABULARY_REVISIONS: Record<LearningLanguage, number> = { es: 4, en: 6 }
 const STORE_PROGRESS = 'wordProgress'
 const STORE_SESSIONS = 'sessions'
 const STORE_SETTINGS = 'settings'

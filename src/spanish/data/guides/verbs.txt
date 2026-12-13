@@ -1,0 +1,30 @@
+verbs-01|ser|介绍自己,交流回应|Soy de Sevilla, ¿y tú?|我是塞维利亚人，你呢？|介绍自己时，用 soy de 说明来自哪里，用 vivo en 说明现在住在哪儿。
+verbs-02|estar|问路,位置方向|¿Dónde está la salida?|出口在哪儿？|问出口在哪儿用 dónde está，想先确认有没有出口则用 hay。
+verbs-03|tener|职场沟通,礼貌请求|¿Tienes un minuto?|能占用你一分钟吗？|找同事说件小事前常用这句问对方是否方便，un minuto 不一定真指一分钟。
+verbs-04|hacer|礼貌请求,旅行住宿|¿Me puedes hacer una foto?|能帮我拍张照吗？|在西班牙，拍照常说 hacer una foto，这里的 me 表示镜头对着我。
+verbs-05|ir|交通出行,问路|¿Se puede ir a pie?|能走着去吗？|步行说 ir a pie，坐车则常用 en，比如 ir en autobús。
+verbs-06|venir|约见安排,家人朋友|¿Te apetece venir a casa a cenar?|想来我家吃晚饭吗？|邀朋友来自己家用 venir，答应去朋友家时则用 ir 的变位 voy。
+verbs-07|ver|学校学习,位置方向|Desde aquí no puedo ver la pizarra.|我从这儿看不到黑板。|视线被挡住时用 no veo 就能说看不见，no miro 则表示我没往那儿看。
+verbs-08|mirar|交通出行,日期时间|Voy a mirar el horario del tren.|我查一下火车时刻表。|查时间、查价格都可以用 mirar，后面直接接要查的东西。
+verbs-09|hablar|职场沟通,礼貌请求|¿Podemos hablar del presupuesto?|我们能谈谈预算吗？|和谁谈用 hablar con，谈什么用 hablar de，这里的 del 是 de 和 el 的合写。
+verbs-10|decir|学校学习,交流回应|¿Qué quiere decir «salida»?|“salida”是什么意思？|碰到生词可以用 qué quiere decir 来问词义，把不懂的词放在最后。
+verbs-11|escuchar|日常作息,交通出行|Suelo escuchar música en el metro.|我坐地铁时常听音乐。|主动听音乐用 escuchar，偶然听到邻居家的音乐则常用 oír。
+verbs-12|leer|学校学习,礼貌请求|¿Puedes leer la primera frase en voz alta?|你能把第一句读出来吗？|朗读和默读都能用 leer，加上 en voz alta 或 en silencio 就能区分。
+verbs-13|escribir|交流回应,约见安排|Te voy a escribir al llegar.|我一到就给你发消息。|聊天时 escribir 也指发消息，te 还可以接在原形后，写成 voy a escribirte。
+verbs-14|comer|约见安排,点餐|¿Quedamos para comer el viernes?|周五约个午饭怎么样？|在西班牙，约饭时单说 comer 通常指吃午饭，约晚饭用 cenar。
+verbs-15|beber|点餐,交流回应|¿Qué os pongo de beber?|你们喝点什么？|在西班牙餐馆里，服务员问几位顾客时常用 os，只问你一人时可能换成 te。
+verbs-16|dormir|身体感受,讲述经历|Anoche apenas pude dormir.|我昨晚几乎没合眼。|说睡了多久用 dormir，说几点睡着用 dormirse，比如 me dormí a las once。
+verbs-17|vivir|介绍自己,家居生活|Vivo de alquiler en Málaga.|我在马拉加租房住。|租房住可以说 vivir de alquiler，想说明和别人合租还可以说 compartir piso。
+verbs-18|trabajar|职场沟通,日常作息|Hoy me toca trabajar de noche.|今天轮到我上夜班。|介绍工作安排时，trabajar de noche 指上夜班，trabajar a turnos 指轮班。
+verbs-19|estudiar|学校学习,家人朋友|Mi hija quiere estudiar Medicina.|我女儿想学医。|说想读什么专业时，把专业名直接放在 estudiar 后面，中间不用加介词。
+verbs-20|aprender|运动休闲,学校学习|Quiero aprender a nadar.|我想学游泳。|学做某事要在 aprender 和动作之间加 a，学语言则直接说 aprender español。
+verbs-21|comprar|买菜做饭,家居生活|Voy a comprar pan. ¿Quieres algo?|我去买面包，要我帮你带点什么吗？|泛指买些面包时 pan 前不用加冠词，买一条长面包可以说 una barra de pan。
+verbs-22|pagar|购物付款,点餐|¿Podemos pagar por separado?|我们可以分开结账吗？|分开结账时每人付的钱可以不同，两个人想平摊可以说 pagar a medias。
+verbs-23|abrir|礼貌请求,家居生活|¿Puedo abrir un poco la ventana?|我能把窗户开一点吗？|想把窗户完全敞开，可以说 abrir la ventana de par en par。
+verbs-24|cerrar|购物付款,日期时间|¿A qué hora vais a cerrar hoy?|你们今天几点打烊？|在西班牙问店员也常说 ¿A qué hora cerráis?，这里的“你们”指整家店。
+verbs-25|buscar|家人朋友,日常作息|Vengo a buscar a mi hija.|我来接女儿。|去学校接人也用 buscar，前一个 a 跟着 vengo，后一个 a 引出要接的人。
+verbs-26|encontrar|购物付款,问路|¿Dónde puedo encontrar pilas?|我在哪儿能找到电池？|buscar 强调寻找的过程，encontrar 强调结果，找不到电池就说 no las encuentro。
+verbs-27|querer|家人朋友,情绪状态|Te quiero mucho, mamá.|妈妈，我很爱你。|对家人和伴侣都能说 te quiero，换成 quiero 加动词原形就表示想做某事。
+verbs-28|poder|约见安排,交流回应|¿Vas a poder venir mañana?|你明天能来吗？|这里的 a 属于表示将来的 ir a，poder 和 venir 之间不用再加 a。
+verbs-29|necesitar|看病,约见安排|¿Necesito pedir cita?|我需要预约吗？|说自己需要做某事时，necesitar 后直接接动词原形，别照搬 tener que 里的 que。
+verbs-30|ayudar|礼貌请求,旅行住宿|¿Me puedes ayudar con la maleta?|能帮我拿一下行李箱吗？|说帮忙搬箱子可以用 ayudar a llevar la maleta，接具体动作时要加 a。

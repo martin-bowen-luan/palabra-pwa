@@ -20,7 +20,18 @@ export interface SpanishCloze {
   reviewVersion: 1
 }
 
+export interface SpanishGuide {
+  baseId: string
+  baseTerm: string
+  scenes: [string, string]
+  expression: string
+  translationZh: string
+  tipZh: string
+}
+
 export interface SpanishLearningData {
+  /** Pre-revision-4 session snapshots may not yet contain this. */
+  guide?: SpanishGuide
   lemmaId: string
   lemma: string
   kind: 'lemma' | 'form'
@@ -28,5 +39,6 @@ export interface SpanishLearningData {
   grammarLabel: string
   eligible: boolean
   cloze: SpanishCloze
+  sceneCloze?: SpanishCloze
   source: { url: string; revision: string; license: string }
 }

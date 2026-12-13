@@ -1,0 +1,30 @@
+people-01|persona|点餐,数量比较|El menú cuesta doce euros por persona.|这份套餐每人十二欧元。|说“一个人”时，无论对方是男是女，都用 una persona。
+people-02|hombre|描述人物,交流回应|¿Ves a ese hombre de gafas?|你看到那个戴眼镜的男人了吗？|用 ver 指认某个具体的人时，记得在 ese hombre 前加 a。
+people-03|mujer|描述人物,介绍自己|La mujer de la foto soy yo.|照片里的那个女人就是我。|una mujer 指一位女性，介绍家人时说 mi mujer 通常指自己的妻子。
+people-04|niño|讲述经历,介绍自己|De niño vivía en Cádiz.|我小时候住在加的斯。|男性回忆童年时可以用 de niño 开头，女性说自己小时候则用 de niña。
+people-05|niña|描述人物,衣着用品|¿Quién es la niña de rojo?|穿红衣服的小女孩是谁？|认人时在 niña 后加 de 和颜色就能说清穿着，不用说出具体是哪件衣服。
+people-06|amigo|家人朋友,打招呼|Te presento a un amigo mío.|我给你介绍一位朋友。|mi amigo 是“我的朋友”，un amigo mío 则强调是我朋友中的一位。
+people-07|amiga|约见安排,家人朋友|He quedado con una amiga.|我约了一位女性朋友见面。|amiga 通常只表示女性朋友，想明确说是恋爱中的女朋友可以用 novia。
+people-08|familia|家人朋友,日常作息|Los domingos comemos en familia.|我们一家每周日都一起吃饭。|en familia 强调一家人一起做某件事，两个词之间不用加 la。
+people-09|madre|家人朋友,日常作息|Voy a llamar a mi madre.|我打算给我妈打个电话。|跟别人说起妈妈常用 mi madre，当面叫她时常喊 mamá。
+people-10|padre|家人朋友,打招呼|¿Qué tal está tu padre?|你爸爸近来怎么样？|tu padre 指你爸爸，换成复数 tus padres 通常就指你父母两人了。
+people-11|hijo|介绍自己,家人朋友|Soy hijo único.|我是独生子。|hijo único 指没有兄弟姐妹的男孩，独生女则说 hija única。
+people-12|hija|日常作息,家人朋友|Voy al cole a recoger a mi hija.|我去学校接女儿。|al cole 说明去哪儿，recoger a mi hija 里的 a 引出要接的人。
+people-13|hermano|家人朋友,家居生活|Vivo con mi hermano pequeño.|我和弟弟住在一起。|在西班牙，哪怕弟弟已经成年，也可以叫他 mi hermano pequeño。
+people-14|hermana|家人朋友,数量比较|Mi hermana mayor me lleva tres años.|我姐姐比我大三岁。|hermana 本身不分长幼，加 mayor 指姐姐，加 menor 指妹妹。
+people-15|abuelo|家人朋友,描述人物|Mi abuelo materno era panadero.|我外公以前是面包师。|在 abuelo 后加 materno 指外公，加 paterno 指爷爷。
+people-16|abuela|家人朋友,日期时间|Esta tarde voy a casa de mi abuela.|今天下午我去奶奶家。|说去奶奶家常用 a casa de mi abuela，习惯上在 casa 前省去 la。
+people-17|marido|家人朋友,买菜做饭|Mi marido y yo nos turnamos para cocinar.|我和丈夫轮流做饭。|mi marido y yo 包括说话人自己，后面的动词要用“我们”对应的形式。
+people-18|esposa|家人朋友,打招呼|Le presento a mi esposa.|我给您介绍一下我的妻子。|正式介绍时说 mi esposa 很得体，在西班牙日常聊天也常听到 mi mujer。
+people-19|nombre|旅行住宿,介绍自己|¿A qué nombre está la reserva?|预订时留的是什么名字？|登记时如果 nombre 和 apellidos 分两栏，前一栏填名，后一栏填姓。
+people-20|gente|日常作息,描述人物|Aquí la gente cena tarde.|这里的人晚饭吃得晚。|la gente 虽然指一群人，搭配的动词仍用单数，所以这里用 cena。
+people-21|bebé|家人朋友,描述人物|El bebé tiene seis meses.|宝宝六个月大了。|在西班牙，即使说的是女婴，也很常用 el bebé 来称呼她。
+people-22|estudiante|购物付款,学校学习|¿Hay descuento con el carné de estudiante?|凭学生证有优惠吗？|男学生用 el estudiante，女学生用 la estudiante，词尾都保留 e。
+people-23|profesor|学校学习,交流回应|¿Quién es tu profesor de español?|你的西班牙语老师是谁？|在 profesor 后用 de 接学科名，就能说明教哪一科，比如 profesor de música。
+people-24|compañero|职场沟通,描述人物|Es mi compañero de trabajo.|他是我的同事。|compañero 后面接 de clase 指同学，接 de piso 则指合租室友。
+people-25|vecino|家居生活,描述人物|El vecino de arriba toca la batería.|楼上的邻居打架子鼓。|说楼下的邻居可以用 el vecino de abajo，隔壁邻居则是 el vecino de al lado。
+people-26|señor|打招呼,职场沟通|Buenos días, señor Ruiz.|早上好，鲁伊斯先生。|当面打招呼时直接用 señor 加姓氏，前面不用加 el。
+people-27|señora|职场沟通,礼貌请求|¿Está la señora López?|洛佩斯女士在吗？|打电话请人转接时用 la señora 加姓氏，当面称呼她时去掉 la。
+people-28|joven|讲述经历,交通出行|Una joven me ayudó a subir la maleta.|一位年轻姑娘帮我把行李箱提了上去。|una joven 指一位年轻女性，换成 un joven 就指一位年轻男性，词尾不变。
+people-29|adulto|购物付款,运动休闲|Una entrada de adulto, por favor.|请给我一张成人票。|买票时 de adulto 说明票种，换成 de niño 就是儿童票。
+people-30|pareja|家人朋友,约见安排|¿Puedo llevar a mi pareja?|我能带上我的伴侣吗？|用 mi pareja 介绍另一半时，无需说明对方的性别或两人是否结婚。

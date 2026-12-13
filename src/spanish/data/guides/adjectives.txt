@@ -1,0 +1,30 @@
+adjectives-01|bueno|表达喜好,点餐|¡Qué bueno está este queso!|这奶酪真好吃！|夸食物好吃常用 estar bueno，说它对身体有益则用 ser bueno para la salud。
+adjectives-02|malo|买菜做饭,家居生活|Creo que este huevo está malo.|我觉得这个鸡蛋坏了。|在西班牙，estar malo 用来形容食物时常指变质，用来形容人时常指生病。
+adjectives-03|grande|衣着用品,购物付款|Este abrigo me queda grande.|这件大衣我穿着太大了。|es grande 只描述衣服本身的大小，me queda grande 说明穿在我身上偏大。
+adjectives-04|pequeño|购物付款,数量比较|¿Tiene uno más pequeño?|您有小一点的吗？|买包时可以用 uno 指代 un bolso，换成买衬衫就要说 una más pequeña。
+adjectives-05|nuevo|购物付款,交通出行|Busco un coche nuevo.|我在物色一辆新车。|un coche nuevo 通常指全新的车，mi nuevo coche 也可能是刚买的二手车。
+adjectives-06|viejo|衣着用品,颜色外观|Este jersey ya está muy viejo.|这件毛衣已经很旧了。|说衣物穿旧了可以用 viejo，说人上了年纪时用 mayor 通常更客气。
+adjectives-07|joven|描述人物,家人朋友|Mi madre parece muy joven.|我妈妈看起来很年轻。|说一个人年轻，无论男女都用 joven，复数 jóvenes 要在 o 上加重音符号。
+adjectives-08|bonito|颜色外观,衣着用品|¡Qué vestido tan bonito!|这条连衣裙真漂亮！|夸连衣裙 vestido 用 bonito，换成半身裙 falda 就要改用 bonita。
+adjectives-09|feo|颜色外观,表达喜好|Ese color me parece feo.|我觉得那个颜色不好看。|直接说 feo 语气比较重，陪人挑衣服时说 no me convence 会委婉些。
+adjectives-10|fácil|学校学习,表达喜好|Me gusta este libro porque es fácil de leer.|我喜欢这本书，因为它读起来很容易。|说一本书读起来容易用 fácil de leer，改说 es fácil leerlo 时不用 de。
+adjectives-11|difícil|交通出行,位置方向|Es difícil aparcar por aquí.|这附近很难停车。|如果别人停车很轻松，只有你觉得难，可以说 me resulta difícil aparcar。
+adjectives-12|rápido|交通出行,数量比较|¿Qué es más rápido, el metro o el autobús?|地铁和公交车哪个更快？|回答哪一个更快时，用 más rápido que，把拿来比较的另一项放在 que 后面。
+adjectives-13|lento|旅行住宿,交流回应|El wifi del hotel es muy lento.|酒店的网速很慢。|形容网速慢可以用 lento，请别人说慢一点时则常说 Más despacio, por favor。
+adjectives-14|caliente|点餐,身体感受|El café está demasiado caliente.|这咖啡太烫了。|饮料烫可以说 está caliente，人觉得热要说 tengo calor，以免引起误会。
+adjectives-15|frío|表达喜好,点餐|Prefiero el café frío.|我更喜欢喝凉咖啡。|在西班牙想要加冰的咖啡可以点 café con hielo，冰块常会另装一杯。
+adjectives-16|limpio|家居生活,礼貌请求|¿Me das un vaso limpio?|能给我一个干净的杯子吗？|说杯子已经干净了用 está limpio，说要把杯子洗一洗用 lavar el vaso。
+adjectives-17|sucio|衣着用品,家居生活|Tengo el pantalón sucio de barro.|我的裤子沾上泥了。|想说明是被什么弄脏的，可以在 sucio 后接 de，沾了油就是 sucio de aceite。
+adjectives-18|abierto|买菜做饭,日期时间|¿Está abierto el mercado los domingos?|这个市场周日营业吗？|问是否营业用 estar abierto，想知道几点开门就用动词 abrir 来问。
+adjectives-19|cerrado|点餐,旅行住宿|El restaurante está cerrado por vacaciones.|这家餐馆因休假暂停营业。|看店门上的告示时，cerrado por 后面常写停业原因，cerrado hasta 后面则写时间。
+adjectives-20|lleno|旅行住宿,讲述经历|El centro estaba lleno de turistas.|当时市中心到处都是游客。|说一个地方挤满了谁，或容器里装满了什么，都可以用 lleno de。
+adjectives-21|vacío|交通出行,旅行住宿|El depósito está casi vacío.|油箱快空了。|casi vacío 表示还剩一点，想说还剩半箱油可以用 medio lleno。
+adjectives-22|feliz|情绪状态,家人朋友|Me hace feliz verte.|见到你我很开心。|说什么让自己开心时，可以把那件事放在 me hace feliz 后面，比如 viajar。
+adjectives-23|triste|情绪状态,家人朋友|Te veo un poco triste.|我看你好像有点难过。|说自己正难过用 estoy triste，说某件事让自己难过可以用 me pone triste。
+adjectives-24|cansado|情绪状态,身体感受|Estoy cansado de esperar.|我已经等烦了。|单说 estoy cansado 常指身体累了，后面接 de 和动词原形还可以表示厌倦。
+adjectives-25|importante|职场沟通,约见安排|Es importante llegar a tiempo.|准时到很重要。|提醒大家做某事很重要时，es importante 后面直接接动词原形，不加 de。
+adjectives-26|diferente|点餐,表达喜好|Quiero probar algo diferente.|我想尝点不一样的。|说清跟什么不一样时可以加 de，比如 diferente de lo de ayer 指跟昨天的不一样。
+adjectives-27|igual|衣着用品,颜色外观|Tu mochila es igual que la mía.|你的背包跟我的一样。|只想说两个背包一样贵，可以把 igual que 换成 igual de cara que。
+adjectives-28|correcto|购物付款,交流回应|¿Es correcto este importe?|这个金额对吗？|对方跟你核对金额或订单内容时，单说 Correcto 就能确认对方说得对。
+adjectives-29|posible|礼貌请求,旅行住宿|¿Sería posible cambiar de habitación?|请问可以换个房间吗？|向前台提要求时，把 es posible 换成 sería posible，语气会更委婉。
+adjectives-30|listo|约见安排,交通出行|¿Estás listo para salir?|你准备好出门了吗？|问人准备好了没有要用 estar listo，换成 ser listo 就是在说这个人聪明。

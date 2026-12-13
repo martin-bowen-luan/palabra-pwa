@@ -7,6 +7,7 @@ import { currentSpanishWord, normalizeSpanish, spanishHint } from './course'
 import { useSpanish } from './SpanishProvider'
 import { SpanishPrompt } from './SpanishPrompt'
 import { SpanishGrammarLabel } from './SpanishGrammarLabel'
+import { SpanishGuide } from './SpanishGuide'
 import { StudyFrame } from '../study/StudyFrame'
 import base from '../styles/App.module.css'
 import styles from './Spanish.module.css'
@@ -70,6 +71,8 @@ export function SpanishStudyPage() {
       {!feedback.answerRevealed&&alternatives.length>0&&<div className={styles.grammarComparison}><h2>哪里不同</h2><p>你写的词形在词典中对应：</p>{alternatives.map(item=><p key={item.id}><span lang="es">{item.term}</span>：{item.spanishData!.lemma} · <SpanishGrammarLabel data={item.spanishData!}/></p>)}<p>本题需要：<SpanishGrammarLabel data={word.spanishData!}/></p></div>}
       <p><span className={styles.grammar}>{word.partOfSpeech}</span>　{word.meaningZh}</p>
       <p className={styles.grammar}>原词：<span lang="es">{word.spanishData!.lemma}</span>{word.spanishData!.grammar.noteZh&&` · ${word.spanishData!.grammar.noteZh}`}</p>
+      <SpanishGuide word={vocabulary.find(item => item.id === word.id) ?? word} vocabulary={vocabulary}
+        prompt={question.before + question.answer + question.after} />
       <button className={base.textButton} onClick={()=>navigate(`/library?word=${encodeURIComponent(word.id)}`,{state:{wordLinkFrom:'/study'}})}>查看词典与变化表</button>
     </section>}
   </StudyFrame>

@@ -1,0 +1,30 @@
+time-01|uno|购物付款,数量比较|De chocolate solo queda uno.|巧克力味的只剩一个了。|单说“一个”可以用 uno，后面跟阳性单数名词时要缩成 un，比如 un helado。
+time-02|dos|点餐,礼貌请求|Una mesa para dos junto a la ventana, por favor.|麻烦安排一张靠窗的双人桌。|订位时说 para dos 就能说明用餐人数，不必再补上 personas。
+time-03|tres|买菜做饭,礼貌请求|¿Me pone tres tomates maduros?|麻烦给我拿三个熟透的西红柿，好吗？|tres 后的 tomate 要变成复数，形容西红柿的 maduro 也得跟着加上 s。
+time-04|cuatro|介绍自己,位置方向|Vivo en el número cuatro de esta calle.|我住在这条街的四号。|报门牌号用 número cuatro，报楼层时说“第四层”通常用 el cuarto piso。
+time-05|cinco|约见安排,日期时间|Llego en cinco minutos.|我五分钟后到。|en cinco minutos 从现在往后算，hace cinco minutos 则是五分钟前。
+time-06|seis|日常作息,日期时间|Me levanto a las seis y media.|我六点半起床。|报时说 son las seis，说明几点做某件事时要用 a las seis。
+time-07|siete|约见安排,日期时间|¿Quedamos sobre las siete?|咱们七点左右见好吗？|sobre las siete 给时间留了余地，要约七点整就说 a las siete en punto。
+time-08|ocho|交通出行,日期时间|El tren sale a las ocho menos cuarto.|火车七点四十五分发车。|听到 ocho menos cuarto 要从八点往回算一刻钟，别听成八点一刻。
+time-09|nueve|交通出行,问路|¿La línea nueve llega al aeropuerto?|九号线到机场吗？|说线路编号时把 nueve 放在 línea 后面，知道在谈地铁时也可以简称 la nueve。
+time-10|diez|购物付款,礼貌请求|¿Tienes cambio de diez euros?|能帮我把十欧元换成零钱吗？|一张十欧元纸币说 un billete de diez euros，面额前别漏掉 de。
+time-11|día|打招呼,交流回应|¡Que pases un buen día!|祝你今天过得愉快！|día 虽然以 a 结尾，却是阳性名词，可以连着 un buen día 和 buenos días 一起记。
+time-12|semana|运动休闲,日常作息|Voy a nadar dos veces a la semana.|我每周去游两次泳。|“每周一次”说 una vez a la semana，从两次起要把 vez 换成 veces。
+time-13|mes|约见安排,日期时间|¿Nos vemos a finales de mes?|我们月底见个面好吗？|a finales de mes 指月底那几天，特指最后一天要说 el último día del mes。
+time-14|año|介绍自己,讲述经历|Llevo un año aquí.|我在这儿已经一年了。|llevo un año 表示一直持续到现在，想说“一年前来的”可以用 llegué hace un año。
+time-15|hora|日期时间,看病|¿A qué hora abre la farmacia?|药店几点开门？|问某件事发生在几点用 a qué hora，问现在几点则用 qué hora es。
+time-16|minuto|日期时间,交流回应|Falta un minuto para las diez.|还差一分钟到十点。|还差一分钟用 falta un minuto，换成两分钟时动词也要变成 faltan。
+time-17|segundo|运动休闲,数量比较|Ganamos por un segundo.|我们以一秒的优势获胜。|比赛中说赢了或输了多少秒，可以用 por 引出时间差，比如 por un segundo。
+time-18|momento|职场沟通,礼貌请求|¿Tienes un momento para hablar?|你有空聊两句吗？|un momento 没有固定时长，接电话时说 Un momento, por favor 就是请对方稍等。
+time-19|fecha|职场沟通,约见安排|¿Podemos cambiar la fecha de la reunión?|我们能改一下开会的日期吗？|初次商定日期用 fijar una fecha，改动已定的日期则用 cambiar la fecha。
+time-20|calendario|学校学习,日期时间|Voy a consultar el calendario escolar.|我去查一下校历。|查放假日期看 el calendario escolar，查每天几点上课则看 el horario。
+time-21|lunes|职场沟通,日常作息|Los lunes trabajo desde casa.|我每周一都在家办公。|el lunes 通常指某个星期一，换成 los lunes 就表示每个星期一。
+time-22|martes|日期时间,交流回应|Hoy es martes, ¿verdad?|今天是星期二，对吧？|说今天是星期几时，es 后面直接接 martes，一般不用加 el。
+time-23|miércoles|约见安排,职场沟通|¿Y si lo dejamos para el miércoles?|要不我们把这事推到周三？|miércoles 的重音落在第一个音节，写成 los miércoles 时也要保留 é 上的重音符号。
+time-24|jueves|旅行住宿,日期时间|El museo abre de jueves a domingo.|博物馆周四至周日开放。|说 de jueves a domingo 时两头都省去 el，单说周四开门则用 abre el jueves。
+time-25|viernes|约见安排,家人朋友|¿Qué haces este viernes?|这周五你有什么安排？|viernes 前有 este 就不用再加 el，换成“上周五”则说 el viernes pasado。
+time-26|sábado|运动休闲,日期时间|El sábado por la tarde voy a escalar.|周六下午我去攀岩。|在西班牙，说周六下午通常先说 el sábado，再接 por la tarde。
+time-27|domingo|购物付款,日常作息|Cada domingo hay mercadillo en la plaza.|每周日广场上都有集市。|cada 后面用单数 domingo，换成 los domingos 也能表示每周日。
+time-28|mediodía|购物付款,日期时间|¿Cerráis al mediodía?|你们中午关门吗？|mediodía 连写指中午，分开写成 medio día 就表示半天。
+time-29|medianoche|交通出行,日期时间|El último metro pasa a medianoche.|末班地铁在午夜十二点经过这里。|a medianoche 中间通常不加冠词，也可以换成 a las doce de la noche。
+time-30|fin|学校学习,日期时间|El viernes es la fiesta de fin de curso.|学年末的庆祝会定在周五。|fin de curso 指学年结束，换成 fin de semana 就是常说的“周末”。
